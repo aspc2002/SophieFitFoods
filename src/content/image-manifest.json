@@ -1,0 +1,321 @@
+{
+  "almonds": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "artichokes": {
+    "width": 1024,
+    "height": 652,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "avocado-peas": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "baked-salmon-pesto": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "bread": {
+    "width": 681,
+    "height": 1024,
+    "widths": [
+      480,
+      681
+    ]
+  },
+  "broccoli": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "broccoli-almond-bowl": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "broccoli-brown-rice": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "carrots": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "chicken-tray-bake": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "chickpea-curry": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "chickpea-feta-bowl": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "chickpeas": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "cottage-cheese-blackberries": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "eggs": {
+    "width": 681,
+    "height": 1024,
+    "widths": [
+      480,
+      681
+    ]
+  },
+  "eggs-avocado-toast": {
+    "width": 1024,
+    "height": 768,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "hero-salmon-chickpea-bowl": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "hummus": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "kale": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "lentil-vegetable-soup": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "lentils": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "olives": {
+    "width": 681,
+    "height": 1024,
+    "widths": [
+      480,
+      681
+    ]
+  },
+  "overnight-oats": {
+    "width": 675,
+    "height": 1024,
+    "widths": [
+      480,
+      675
+    ]
+  },
+  "potatoes": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "roasted-carrots": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "roasted-vegetable-quinoa": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "salmon-avocado": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "salmon-herby-yoghurt": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "spiced-chicken-bowl": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "sweet-potato-black-bean-chilli": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "sweet-potatoes": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "table-setting": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "tofu": {
+    "width": 681,
+    "height": 1024,
+    "widths": [
+      480,
+      681
+    ]
+  },
+  "white-bean-avocado-salad": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "yoghurt-blueberry-pots": {
+    "width": 1024,
+    "height": 683,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
+  "yoghurt-jar": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  }
+}

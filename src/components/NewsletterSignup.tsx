@@ -1,0 +1,68 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef } from "react";
+import { consent } from "@/content/site";
+import { validateNewsletter, type NewsletterInput } from "@/lib/validation";
+import { BotTrap, Field, FieldError, FormMessage } from "./fields";
+import { buttonClass } from "./ui";
+import { formsConnected, useForm } from "./useForm";
+
+export function NewsletterSignup() {
+  const { state, errors, message, result, onSubmit, clear } = useForm<NewsletterInput>({
+    endpoint: "/api/newsletter",
+    read: (f) => ({ firstName: f.get("firstName"), email: f.get("email"), consent: f.get("consent") === "on", consentVersion: consent.version }),
+    validate: validateNewsletter,
+    notConnected: "The early-access list isn’t open just yet, so your details have not been saved. Please come back soon.",
+  });
+  const done = useRef<HTMLDivElement>(null);
+  useEffect(() => { if (state === "done") done.current?.focus(); }, [state]);
+
+  if (state === "done") {
+    return (
+      <div ref={done} tabIndex={-1} role="status" className="rounded-lg bg-white p-8 text-ink outline-none sm:p-10">
+        {result === "pending" ? (
+          <>
+            <h3 className="display text-3xl">Almost there!</h3>
+            <p className="mt-4 text-lead">Please check your inbox and click the link in our email to confirm your place on the list. If you can’t see it, look in your spam folder.</p>
+          </>
+        ) : (
+          <>
+            <h3 className="display text-3xl">You’re on the list!</h3>
+            <p className="mt-4 text-lead">Thank you for joining Sophie FitFoods. We’ll be in touch with the latest news about Sophie’s Diet Planner.</p>
+          </>
+        )}
+      </div>
+    );
+  }
+
+  return (
+    <form noValidate onSubmit={onSubmit} aria-label="Join the early-access list" className="relative grid content-start gap-5 self-start rounded-lg bg-white p-6 text-ink sm:p-9">
+      {!formsConnected && (
+        <p className="rounded-md bg-fats/25 px-4 py-3">The list opens very soon. You can look around now, and come back to sign up.</p>
+      )}
+      <Field id="nl-first-name" name="firstName" label="First name" autoComplete="given-name" maxLength={60} error={errors.firstName} onChange={() => clear("firstName")} />
+      <Field id="nl-email" name="email" type="email" inputMode="email" label="Email address" autoComplete="email" maxLength={254} error={errors.email} onChange={() => clear("email")} />
+      <div>
+        <div className="flex items-start gap-3">
+          <input
+            id="nl-consent" name="consent" type="checkbox" onChange={() => clear("consent")}
+            aria-required aria-invalid={errors.consent ? true : undefined} aria-describedby={errors.consent ? "nl-consent-error" : undefined}
+            className="mt-0.5 size-6 shrink-0 accent-vegetables"
+          />
+          <label htmlFor="nl-consent" className="text-[0.95rem] leading-snug">{consent.text}</label>
+        </div>
+        <FieldError id="nl-consent" error={errors.consent} />
+      </div>
+      <BotTrap id="nl-website" />
+      <button type="submit" disabled={state === "sending"} className={buttonClass("dark", "w-full")}>
+        {state === "sending" ? "Joining…" : "Join the early-access list"}
+      </button>
+      <FormMessage>{message}</FormMessage>
+      <p className="text-[0.9rem] text-ink-soft">
+        We’ll only use your details to send these emails. Every email has an unsubscribe link. Read our{" "}
+        <Link href="/privacy" className="text-link">privacy policy</Link>.
+      </p>
+    </form>
+  );
+}
