@@ -53,8 +53,17 @@ export const waitlistPopup = {
 };
 
 /**
+ * GOOGLE SHEET WAITLIST
+ * The web app link from Google Apps Script, ending in /exec (see README). While it is "", the
+ * waitlist uses the website's own server, or says it isn't open yet if there isn't one.
+ * This link is public by design. It can add a sign-up but can't read the sheet.
+ */
+export const waitlistSheetUrl = process.env.NEXT_PUBLIC_WAITLIST_SHEET_URL || "";
+
+/**
  * The exact sentence people agree to when they join the list. It is stored with each signup.
- * If you change the wording, change the version too, so you can prove who agreed to what.
+ * If you change the wording, change the version too, so you can prove who agreed to what,
+ * and copy both into google-sheet/Code.gs and the script in the Google Sheet.
  */
 export const consent = {
   version: "2026-12-v1",

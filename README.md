@@ -62,6 +62,17 @@ To make the forms work from GitHub Pages, publish Option 1 too, then:
 
 Without these settings the form tells people that the list isn't open and that nothing was saved.
 
+### Google Sheet (works on GitHub Pages, no server needed)
+
+1. Create a Google Sheet and open **Extensions > Apps Script**.
+2. Replace everything there with `google-sheet/Code.gs` and save.
+3. **Deploy > New deployment > Web app**. Set **Execute as** to **Me** and **Who has access** to **Anyone**.
+4. Put the link ending in `/exec` in `waitlistSheetUrl` in `src/content/site.ts`.
+5. Join the list yourself and check that a row appears.
+
+Keep the sheet private. After changing the script, use **Deploy > Manage deployments > Edit > New version**.
+Send the emails through a mailing service with an unsubscribe link, not from an ordinary inbox.
+
 ### Brevo
 
 1. Create a contact list and note its number.

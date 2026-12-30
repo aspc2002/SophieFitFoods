@@ -11,12 +11,14 @@ type State = "idle" | "sending" | "done";
 
 interface Options<T> {
   endpoint: string;
+  /** Send to this Google Apps Script link instead of the site's own server. */
+  sheetUrl?: string;
   read: (form: FormData) => Record<string, unknown>;
   validate: (raw: Record<string, unknown>) => { errors: Partial<Record<keyof T, string>> };
   notConnected: string;
 }
 
-export function useForm<T>({ endpoint, read, validate, notConnected }: Options<T>) {
+export function useForm<T>({ endpoint, sheetUrl, read, validate, notConnected }: Options<T>) {
   const [state, setState] = useState<State>("idle");
   const [errors, setErrors] = useState<Partial<Record<keyof T, string>>>({});
   const [message, setMessage] = useState("");
@@ -40,13 +42,14 @@ export function useForm<T>({ endpoint, read, validate, notConnected }: Options<T
 
     setMessage("");
     if (showErrors(validate(raw).errors)) return;
-    if (!formsConnected) return setMessage(notConnected);
+    if (!formsConnected && !sheetUrl) return setMessage(notConnected);
 
     setState("sending");
     try {
-      const res = await fetch(`${base}${endpoint}`, {
+      const res = await fetch(sheetUrl || `${base}${endpoint}`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        // Apps Script can't answer the extra permission request browsers make before sending JSON to another site.
+        headers: { "Content-Type": sheetUrl ? "text/plain;charset=utf-8" : "application/json" },
         body: JSON.stringify({ ...raw, website: fd.get("website"), elapsed: Math.round(performance.now() - opened.current) }),
       });
       const data = await res.json().catch(() => ({}));

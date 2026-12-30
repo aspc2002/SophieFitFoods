@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { consent } from "@/content/site";
+import { consent, waitlistSheetUrl } from "@/content/site";
 import { validateNewsletter, type NewsletterInput } from "@/lib/validation";
 import { BotTrap, Field, FieldError, FormMessage } from "./fields";
 import { buttonClass } from "./ui";
@@ -16,7 +16,8 @@ export function NewsletterSignup({ inPopup = false }: { inPopup?: boolean }) {
   const id = inPopup ? "pop" : "nl";
   const { state, errors, message, result, onSubmit, clear } = useForm<NewsletterInput>({
     endpoint: "/api/newsletter",
-    read: (f) => ({ firstName: f.get("firstName"), email: f.get("email"), consent: f.get("consent") === "on", consentVersion: consent.version }),
+    sheetUrl: waitlistSheetUrl,
+    read: (f) => ({ firstName: f.get("firstName"), email: f.get("email"), consent: f.get("consent") === "on", consentVersion: consent.version, page: location.pathname }),
     validate: validateNewsletter,
     notConnected: "The waitlist isn’t open just yet, so your details have not been saved. Please come back soon.",
   });
@@ -47,7 +48,7 @@ export function NewsletterSignup({ inPopup = false }: { inPopup?: boolean }) {
 
   return (
     <form noValidate onSubmit={onSubmit} aria-label="Join the waitlist" className={`relative grid content-start self-start rounded-lg bg-white text-ink ${inPopup ? "gap-4" : "gap-5 p-6 sm:p-9"}`}>
-      {!formsConnected && (
+      {!formsConnected && !waitlistSheetUrl && (
         <p className="rounded-md bg-fats/25 px-4 py-3">The list opens very soon. You can look around now, and come back to sign up.</p>
       )}
       <Field id={`${id}-first-name`} name="firstName" label="First name" autoComplete="given-name" maxLength={60} error={errors.firstName} onChange={() => clear("firstName")} />

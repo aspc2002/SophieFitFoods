@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { LegalPage, OwnerDetails } from "@/components/LegalPage";
-import { consent } from "@/content/site";
+import { consent, waitlistSheetUrl } from "@/content/site";
 import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta({
@@ -37,6 +37,7 @@ export default function PrivacyPage() {
 
       <h2>Who we share it with</h2>
       <p>We use trusted companies to run the website and send emails. They act on our instructions and may only use your details to provide that service. They are our website hosting provider and our email provider{analytics ? ", and Google for visitor statistics if you accept them" : ""}. We don’t sell or rent personal data.</p>
+      {waitlistSheetUrl && <p>The waitlist is stored in a private Google Sheet. When you join, your browser sends your details directly to Google, which also receives technical information such as your IP address. Google may process data outside the UK and European Economic Area. Read <a className="text-link" href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google’s privacy policy</a>.</p>}
       <p>If a provider handles data outside the UK or European Economic Area, we rely on recognised safeguards, such as an adequacy decision or standard contractual clauses.</p>
 
       <h2>Your rights</h2>
