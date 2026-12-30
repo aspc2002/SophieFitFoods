@@ -18,7 +18,7 @@ export const site = {
 
   /** Paste full profile links, for example "https://www.tiktok.com/@yourname". */
   social: [
-    { name: "TikTok", url: "" },
+    { name: "TikTok", url: "https://www.tiktok.com/@sophiefitfoods" },
     { name: "Instagram", url: "https://www.instagram.com/sophiefitfoods/" },
     { name: "Facebook", url: "" },
     { name: "YouTube", url: "" },
