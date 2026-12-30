@@ -58,7 +58,8 @@ export const waitlistPopup = {
  * waitlist uses the website's own server, or says it isn't open yet if there isn't one.
  * This link is public by design. It can add a sign-up but can't read the sheet.
  */
-export const waitlistSheetUrl = process.env.NEXT_PUBLIC_WAITLIST_SHEET_URL || "";
+export const waitlistSheetUrl = process.env.NEXT_PUBLIC_WAITLIST_SHEET_URL ??
+  "https://script.google.com/macros/s/AKfycbyTqlE4mIMzCyPkRk1aiRLC5LLlnWId_kG6qwFl15o-AJQX9zXRLjSVL5ptVJxFN8y1/exec";
 
 /**
  * The exact sentence people agree to when they join the list. It is stored with each signup.
