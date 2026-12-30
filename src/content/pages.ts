@@ -38,14 +38,6 @@ export const home = {
   counting: {
     title: "How to count your carbs.",
     text: "Counting carbs simply means knowing how much carbohydrate is in the food you eat. It takes a little practice, and then it becomes second nature.",
-    steps: [
-      { title: "Spot the orange foods", text: "Bread, rice, pasta, potatoes, fruit, beans, lentils, yoghurt and milk all count, and so do sweet foods and drinks." },
-      { title: "Read the label", text: "Find “Carbohydrate” per 100 g. Use the total, not only the line that says “of which sugars”. Check if the figure is for dry or cooked food." },
-      { title: "Weigh your portion", text: "Kitchen scales show you what you really serve. It’s often more, or less, than you would guess." },
-      { title: "Add it up", text: "Work out the carbs in each orange food, then add them together. That’s the total for your meal." },
-    ],
-    formula: { parts: ["Carbs per 100 g", "Your portion in grams"], result: "Carbs in your portion" },
-    note: "There’s no single right amount for everyone. It depends on your body, your activity, your health and your goals. This is general information and must not be used to work out insulin or other medication. If you have diabetes, follow the advice of your diabetes team.",
   },
   after40: {
     title: "Why eating well after 40 matters.",

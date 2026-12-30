@@ -92,21 +92,6 @@ export default function HomePage() {
       <section id="count-carbs" className="band bg-white">
         <div className="wrap">
           <SectionHeading title={counting.title} className="max-w-3xl">{counting.text}</SectionHeading>
-          <ol className="mt-12 grid gap-x-8 gap-y-9 sm:grid-cols-2 lg:grid-cols-4">
-            {counting.steps.map((s, i) => (
-              <li key={s.title} className="border-t-4 border-carbs pt-5">
-                <span aria-hidden="true" className="font-serif text-[2.6rem] font-medium leading-none text-carbs-ink">{i + 1}</span>
-                <h3 className="mt-3 font-serif text-[1.45rem] font-semibold leading-snug">{s.title}</h3>
-                <p className="mt-2">{s.text}</p>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-12 flex flex-col items-center gap-x-5 gap-y-2 rounded-lg bg-carbs-pale p-7 text-center font-serif text-[clamp(1.25rem,1.05rem+0.8vw,1.65rem)] font-semibold leading-snug lg:flex-row lg:justify-center">
-            <span>{counting.formula.parts[0]}</span><span className="text-carbs-ink">×</span>
-            <span>{counting.formula.parts[1]}</span><span className="text-carbs-ink">÷ 100 =</span>
-            <span>{counting.formula.result}</span>
-          </p>
-          <p className="mt-6 max-w-[80ch] text-[0.95rem] text-ink-soft">{counting.note}</p>
           <ButtonLink href="/#diet-planner" className="mt-8">Join the Diet Planner waitlist</ButtonLink>
         </div>
       </section>
