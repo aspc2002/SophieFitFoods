@@ -104,3 +104,9 @@ The limit is counted in memory by each server, so add your host's firewall or a 
 
 The photos are licensed under Creative Commons Attribution 2.0. Keep the `/photo-credits` page for as long as you use them.
 The licence details come from the Open Images dataset and Flickr.
+
+## Troubleshooting: the live site shows plain text
+
+If GitHub Pages shows an unstyled page of notes (this README) instead of the website, **Settings > Pages > Source**
+is set to "Deploy from a branch". GitHub then runs its own "pages build and deployment" job, which overwrites the site.
+Set **Source** to **GitHub Actions**, then re-run "Publish to GitHub Pages" in the Actions tab.
