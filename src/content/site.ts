@@ -9,7 +9,9 @@ export const site = {
     "Carbs are not the enemy. It’s about how much you have. Learn to count your carbs, build a balanced plate and eat well after 40.",
   tagline: "Stop obsessing over calories. Start understanding your plate.",
   /** Public web address without a trailing slash. Set NEXT_PUBLIC_SITE_URL when hosting. */
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "")
+    // GitHub reports http:// until "Enforce HTTPS" is on. Search engines should always get the secure address.
+    .replace(/^http:\/\/(?!localhost)/, "https://"),
   plannerLaunch: "early 2027",
 
   /** Paste full profile links, for example "https://www.tiktok.com/@yourname". */
