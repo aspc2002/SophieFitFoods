@@ -8,6 +8,9 @@ import { BotTrap, Field, FieldError, FormMessage } from "./fields";
 import { buttonClass } from "./ui";
 import { formsConnected, useForm } from "./useForm";
 
+/** Set once someone has really joined, so the pop-up stops inviting them. */
+export const JOINED = "sff-waitlist-joined";
+
 /** `inPopup` drops the card styling and gives the fields their own ids, as the homepage has both. */
 export function NewsletterSignup({ inPopup = false }: { inPopup?: boolean }) {
   const id = inPopup ? "pop" : "nl";
@@ -18,7 +21,11 @@ export function NewsletterSignup({ inPopup = false }: { inPopup?: boolean }) {
     notConnected: "The waitlist isn’t open just yet, so your details have not been saved. Please come back soon.",
   });
   const done = useRef<HTMLDivElement>(null);
-  useEffect(() => { if (state === "done") done.current?.focus(); }, [state]);
+  useEffect(() => { 
+    if (state !== "done") return;
+    done.current?.focus();
+    try { localStorage.setItem(JOINED, "1"); } catch {}
+  }, [state]);
 
   if (state === "done") {
     return (

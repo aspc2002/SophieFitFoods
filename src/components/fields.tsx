@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import type { InputHTMLAttributes, TextareaHTMLAttributes } from "react";
 
 type Shared = { id: string; label: string; error?: string };
@@ -36,8 +39,13 @@ export const BotTrap = ({ id }: { id: string }) => (
   </div>
 );
 
-export const FormMessage = ({ children }: { children?: string }) => (
-  <div role="alert">
-    {children && <p className="rounded-md bg-[#fbeae6] px-4 py-3 font-medium text-error">{children}</p>}
-  </div>
-);
+/** Scrolls itself into view, so nobody on a small screen misses it. */
+export function FormMessage({ children }: { children?: string }) {
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => { if (children) box.current?.scrollIntoView({ block: "nearest" }); }, [children]);
+  return (
+    <div ref={box} role="alert" className="scroll-my-4">
+      {children && <p className="rounded-md bg-[#fbeae6] px-4 py-3 font-medium text-error">{children}</p>}
+    </div>
+  );
+}

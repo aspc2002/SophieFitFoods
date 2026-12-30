@@ -1,20 +1,17 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { waitlistPopup as copy } from "@/content/site";
-import { NewsletterSignup } from "./NewsletterSignup";
+import { JOINED, NewsletterSignup } from "./NewsletterSignup";
 import { Plate } from "./Plate";
-import { buttonClass } from "./ui";
-import { formsConnected } from "./useForm";
 
-/** Separate keys, so people who only saw the "opens soon" version still see the real invitation later. */
-const KEY = formsConnected ? "sff-waitlist-closed" : "sff-waitlist-soon-closed";
+/** Session storage empties when the site is closed, so the pop-up returns on the next visit. */
+const CLOSED = "sff-waitlist-closed";
 
-function closedRecently() {
+function skip() {
   try {
-    return Date.now() - Number(localStorage.getItem(KEY)) < copy.quietDays * 864e5;
+    return Boolean(sessionStorage.getItem(CLOSED) || localStorage.getItem(JOINED));
   } catch {
     return true; // Storage is blocked, so we couldn't remember a "no". Better not to ask on every page.
   }
@@ -32,9 +29,9 @@ export function WaitlistPopup() {
   const allowed = !copy.notOn.includes(pathname);
 
   useEffect(() => {
-    if (!allowed || closedRecently()) return;
+    if (!allowed || skip()) return;
     let timer = window.setTimeout(function show() {
-      if (closedRecently()) return;
+      if (skip()) return;
       if (busy()) timer = window.setTimeout(show, 3000);
       else setOpen(true);
     }, copy.delaySeconds * 1000);
@@ -48,7 +45,7 @@ export function WaitlistPopup() {
   }, [open]);
 
   const onClose = useCallback(() => {
-    try { localStorage.setItem(KEY, String(Date.now())); } catch {}
+    try { sessionStorage.setItem(CLOSED, "1"); } catch {}
     setOpen(false);
   }, []);
   const close = () => dialog.current?.close();
@@ -70,14 +67,7 @@ export function WaitlistPopup() {
         </div>
         <div className="grid content-center gap-5 p-6 sm:p-9 md:pt-14">
           <p className="text-lead">{copy.text}</p>
-          {formsConnected ? (
-            <NewsletterSignup inPopup />
-          ) : (
-            <>
-              <p className="rounded-md bg-fats/25 px-4 py-3">{copy.soon}</p>
-              <Link href={copy.soonLink.href} onClick={close} className={buttonClass("dark", "w-full")}>{copy.soonLink.label}</Link>
-            </>
-          )}
+          <NewsletterSignup inPopup />
           <button type="button" onClick={close} className="text-link mx-auto min-h-11 px-3">Close and look around</button>
         </div>
       </div>

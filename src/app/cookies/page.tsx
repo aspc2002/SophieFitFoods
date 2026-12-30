@@ -17,7 +17,7 @@ export default function CookiesPage() {
       <p>Cookies are small files that a website saves on your device. Some websites need them to work. Others use them to measure visits or show advertising. Similar tools, such as your browser’s local storage, follow the same rules.</p>
 
       <h2>What we use</h2>
-      <p>If you close our waitlist invitation, your browser remembers that so we don’t keep asking. This uses local storage entries called <strong>sff-waitlist-closed</strong> and <strong>sff-waitlist-soon-closed</strong>. They hold only the time you closed it, stay on your device and don’t identify you. The invitation can appear again after 30 days.</p>
+      <p>Our waitlist invitation uses two small entries in your browser’s storage. <strong>sff-waitlist-closed</strong> remembers that you closed it, and is deleted when you close the site. <strong>sff-waitlist-joined</strong> remembers that you joined, so we stop inviting you, and stays until you clear your browser data. Neither contains your name or email address.</p>
       {analytics ? (
         <>
           <ul>
