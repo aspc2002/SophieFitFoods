@@ -46,8 +46,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           data={{
             "@context": "https://schema.org",
             "@graph": [
-              { "@type": "Organization", "@id": `${absolute("/")}#organization`, name: site.name, url: absolute("/"), description: site.description, logo: `${absolute("/icon.svg")}`, sameAs: site.social.map((s) => s.url).filter(Boolean) },
-              { "@type": "WebSite", name: site.name, url: absolute("/"), inLanguage: "en-GB", publisher: { "@id": `${absolute("/")}#organization` } },
+              { "@type": "Organization", "@id": `${absolute("/")}#organization`, name: site.name, alternateName: site.alternateNames, founder: { "@type": "Person", name: "Sophie", url: absolute("/about") }, url: absolute("/"), description: site.description, logo: `${absolute("/icon.svg")}`, sameAs: site.social.map((s) => s.url).filter(Boolean) },
+              { "@type": "WebSite", name: site.name, alternateName: site.alternateNames, url: absolute("/"), inLanguage: "en-GB", publisher: { "@id": `${absolute("/")}#organization` } },
             ],
           }}
         />

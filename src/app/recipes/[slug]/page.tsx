@@ -113,6 +113,11 @@ export default async function RecipePage({ params }: Props) {
       </section>
 
       <JsonLd data={{
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        itemListElement: [["Home", "/"], ["Recipes", "/recipes"], [r.title, `/recipes/${r.slug}`]]
+          .map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: absolute(path) })),
+      }} />
+      <JsonLd data={{
         "@context": "https://schema.org", "@type": "Recipe",
         name: r.title, description: r.description, image: [`${site.url}${asset(largestPhoto(r.photo))}`],
         author: { "@type": "Organization", name: site.name, url: absolute("/") },

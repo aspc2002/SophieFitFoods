@@ -5,8 +5,10 @@
  */
 export const site = {
   name: "Sophie FitFoods",
+  /** Other spellings people type into search engines. */
+  alternateNames: ["Sophie Fit Foods", "SophieFitFoods"],
   description:
-    "Carbs are not the enemy. It’s about how much you have. Learn to count your carbs, build a balanced plate and eat well after 40.",
+    "Sophie Fit Foods: eating well after 40. Carbs are not the enemy. Learn how much to have and build a balanced plate.",
   tagline: "Stop obsessing over calories. Start understanding your plate.",
   /** Public web address without a trailing slash. Set NEXT_PUBLIC_SITE_URL when hosting. */
   url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "")
@@ -17,7 +19,7 @@ export const site = {
   /** Paste full profile links, for example "https://www.tiktok.com/@yourname". */
   social: [
     { name: "TikTok", url: "" },
-    { name: "Instagram", url: "" },
+    { name: "Instagram", url: "https://www.instagram.com/sophiefitfoods/" },
     { name: "Facebook", url: "" },
     { name: "YouTube", url: "" },
   ],
