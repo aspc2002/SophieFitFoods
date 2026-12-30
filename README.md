@@ -58,7 +58,7 @@ To make the forms work from GitHub Pages, publish Option 1 too, then:
 - on the full site, set `ALLOWED_ORIGINS` to the Pages address, for example `https://yourname.github.io`
 - in GitHub, add a repository variable `API_BASE_URL` with the full site's address, and publish again
 
-## Switch on the early-access list
+## Switch on the waitlist
 
 Without these settings the form tells people that the list isn't open and that nothing was saved.
 

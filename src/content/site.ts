@@ -6,7 +6,7 @@
 export const site = {
   name: "Sophie FitFoods",
   description:
-    "A fresher, more balanced way to eat well after 40. Understand carbohydrates, vegetables, healthy fats and protein, and enjoy your food.",
+    "Carbs are not the enemy. It’s about how much you have. Learn to count your carbs, build a balanced plate and eat well after 40.",
   tagline: "Stop obsessing over calories. Start understanding your plate.",
   /** Public web address without a trailing slash. Set NEXT_PUBLIC_SITE_URL when hosting. */
   url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
@@ -29,7 +29,7 @@ export const site = {
     taxId: "",
     postalAddress: "",
     contactEmail: "",
-    policiesUpdated: "29 December 2026",
+    policiesUpdated: "30 December 2026",
   },
 };
 
@@ -42,6 +42,20 @@ export const navigation = [
 ];
 
 export const plannerLink = { label: "Diet Planner", href: "/#diet-planner" };
+
+/** The pop-up that invites visitors to join the waitlist. */
+export const waitlistPopup = {
+  title: "It’s not about cutting carbs. It’s about how much.",
+  text: "Sophie’s new Diet Planner is all about counting your carbs, so you can enjoy them in the amount that suits you. It launches in early 2027.",
+  /** Shown instead of the form while sign-ups are not connected. */
+  soon: "The waitlist opens very soon. Until then, see how carb counting works.",
+  soonLink: { label: "How to count your carbs", href: "/#count-carbs" },
+  delaySeconds: 4,
+  /** After someone closes it, wait this long before showing it again. */
+  quietDays: 30,
+  /** Pages where it never appears. */
+  notOn: ["/contact", "/privacy", "/cookies", "/legal", "/photo-credits"],
+};
 
 /**
  * The exact sentence people agree to when they join the list. It is stored with each signup.

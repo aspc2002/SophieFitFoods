@@ -17,6 +17,7 @@ export default function CookiesPage() {
       <p>Cookies are small files that a website saves on your device. Some websites need them to work. Others use them to measure visits or show advertising. Similar tools, such as your browser’s local storage, follow the same rules.</p>
 
       <h2>What we use</h2>
+      <p>If you close our waitlist invitation, your browser remembers that so we don’t keep asking. This uses local storage entries called <strong>sff-waitlist-closed</strong> and <strong>sff-waitlist-soon-closed</strong>. They hold only the time you closed it, stay on your device and don’t identify you. The invitation can appear again after 30 days.</p>
       {analytics ? (
         <>
           <ul>
@@ -27,7 +28,7 @@ export default function CookiesPage() {
         </>
       ) : (
         <>
-          <p>We don’t use analytics, advertising or social media tracking cookies. Our fonts and pictures are stored on our own website, so loading a page doesn’t send requests to advertising or font companies.</p>
+          <p className="mt-4">We don’t use analytics, advertising or social media tracking cookies. Our fonts and pictures are stored on our own website, so loading a page doesn’t send requests to advertising or font companies.</p>
           <p>Our hosting provider may use strictly necessary cookies to keep the service secure.</p>
           <p>If we add optional cookies in future, we will ask first. They will stay off unless you accept, and refusing will be just as easy.</p>
         </>

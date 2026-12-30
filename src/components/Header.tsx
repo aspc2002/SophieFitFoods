@@ -86,7 +86,7 @@ export function Header() {
             </Link>
           ))}
           <Link href={plannerLink.href} onClick={() => setOpen(false)} className={buttonClass("dark", "mt-8 w-full")}>
-            Join the Diet Planner list
+            Join the Diet Planner waitlist
           </Link>
         </nav>
       </div>

@@ -28,7 +28,7 @@ export const colours: FoodColour[] = [
     short: "Carbs",
     summary: "Your body’s main source of energy, and a valuable source of fibre when you choose well.",
     examples: ["Oats", "Potatoes", "Brown rice", "Wholegrain bread", "Fruit", "Yoghurt and milk", "Beans and lentils"],
-    lead: "Carbohydrates are not the enemy. They fuel your day, and the best of them bring fibre, vitamins and real satisfaction to a meal.",
+    lead: "Carbohydrates are not the enemy. It’s about how much you have. In the right amount for you, they fuel your day and bring real satisfaction to a meal.",
     sections: [
       {
         title: "What they are",
@@ -45,6 +45,10 @@ export const colours: FoodColour[] = [
       {
         title: "Yoghurt, milk, beans and lentils",
         text: "It surprises many people, but these belong here too. Milk and yoghurt contain a natural sugar called lactose, and beans, chickpeas and lentils are rich in starch and fibre. They also provide some protein. On Sophie’s plate we count them as orange, so their carbohydrates don’t go unnoticed.",
+      },
+      {
+        title: "It’s about how much",
+        text: "A little rice and a big bowl of rice are the same food, but very different amounts of carbohydrate. That’s why it helps to count. Read the label, weigh your portion and add up the orange foods on your plate.",
       },
       {
         title: "How to include them",
@@ -65,7 +69,7 @@ export const colours: FoodColour[] = [
       { name: "Lentils", note: "Good in soups, salads and stews.", photo: "lentils", alt: "Green lentils with goat’s cheese and mint" },
       { name: "Yoghurt and milk", note: "Choose plain, with no added sugar.", photo: "yoghurt-jar", alt: "A glass jar of plain yoghurt beside two spoons" },
     ],
-    tip: "Swap one refined carbohydrate for a wholegrain version this week. Just one is a good start.",
+    tip: "Weigh your usual portion of rice, pasta or cereal once this week. Then use the label to work out the carbs in it.",
   },
   {
     key: "vegetables",

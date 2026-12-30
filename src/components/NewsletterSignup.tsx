@@ -8,19 +8,21 @@ import { BotTrap, Field, FieldError, FormMessage } from "./fields";
 import { buttonClass } from "./ui";
 import { formsConnected, useForm } from "./useForm";
 
-export function NewsletterSignup() {
+/** `inPopup` drops the card styling and gives the fields their own ids, as the homepage has both. */
+export function NewsletterSignup({ inPopup = false }: { inPopup?: boolean }) {
+  const id = inPopup ? "pop" : "nl";
   const { state, errors, message, result, onSubmit, clear } = useForm<NewsletterInput>({
     endpoint: "/api/newsletter",
     read: (f) => ({ firstName: f.get("firstName"), email: f.get("email"), consent: f.get("consent") === "on", consentVersion: consent.version }),
     validate: validateNewsletter,
-    notConnected: "The early-access list isn’t open just yet, so your details have not been saved. Please come back soon.",
+    notConnected: "The waitlist isn’t open just yet, so your details have not been saved. Please come back soon.",
   });
   const done = useRef<HTMLDivElement>(null);
   useEffect(() => { if (state === "done") done.current?.focus(); }, [state]);
 
   if (state === "done") {
     return (
-      <div ref={done} tabIndex={-1} role="status" className="rounded-lg bg-white p-8 text-ink outline-none sm:p-10">
+      <div ref={done} tabIndex={-1} role="status" className={`rounded-lg bg-white text-ink outline-none ${inPopup ? "" : "p-8 sm:p-10"}`}>
         {result === "pending" ? (
           <>
             <h3 className="display text-3xl">Almost there!</h3>
@@ -37,26 +39,26 @@ export function NewsletterSignup() {
   }
 
   return (
-    <form noValidate onSubmit={onSubmit} aria-label="Join the early-access list" className="relative grid content-start gap-5 self-start rounded-lg bg-white p-6 text-ink sm:p-9">
+    <form noValidate onSubmit={onSubmit} aria-label="Join the waitlist" className={`relative grid content-start self-start rounded-lg bg-white text-ink ${inPopup ? "gap-4" : "gap-5 p-6 sm:p-9"}`}>
       {!formsConnected && (
         <p className="rounded-md bg-fats/25 px-4 py-3">The list opens very soon. You can look around now, and come back to sign up.</p>
       )}
-      <Field id="nl-first-name" name="firstName" label="First name" autoComplete="given-name" maxLength={60} error={errors.firstName} onChange={() => clear("firstName")} />
-      <Field id="nl-email" name="email" type="email" inputMode="email" label="Email address" autoComplete="email" maxLength={254} error={errors.email} onChange={() => clear("email")} />
+      <Field id={`${id}-first-name`} name="firstName" label="First name" autoComplete="given-name" maxLength={60} error={errors.firstName} onChange={() => clear("firstName")} />
+      <Field id={`${id}-email`} name="email" type="email" inputMode="email" label="Email address" autoComplete="email" maxLength={254} error={errors.email} onChange={() => clear("email")} />
       <div>
         <div className="flex items-start gap-3">
           <input
-            id="nl-consent" name="consent" type="checkbox" onChange={() => clear("consent")}
-            aria-required aria-invalid={errors.consent ? true : undefined} aria-describedby={errors.consent ? "nl-consent-error" : undefined}
+            id={`${id}-consent`} name="consent" type="checkbox" onChange={() => clear("consent")}
+            aria-required aria-invalid={errors.consent ? true : undefined} aria-describedby={errors.consent ? `${id}-consent-error` : undefined}
             className="mt-0.5 size-6 shrink-0 accent-vegetables"
           />
-          <label htmlFor="nl-consent" className="text-[0.95rem] leading-snug">{consent.text}</label>
+          <label htmlFor={`${id}-consent`} className="text-[0.95rem] leading-snug">{consent.text}</label>
         </div>
-        <FieldError id="nl-consent" error={errors.consent} />
+        <FieldError id={`${id}-consent`} error={errors.consent} />
       </div>
-      <BotTrap id="nl-website" />
+      <BotTrap id={`${id}-website`} />
       <button type="submit" disabled={state === "sending"} className={buttonClass("dark", "w-full")}>
-        {state === "sending" ? "Joining…" : "Join the early-access list"}
+        {state === "sending" ? "Joining…" : "Join the waitlist"}
       </button>
       <FormMessage>{message}</FormMessage>
       <p className="text-[0.9rem] text-ink-soft">

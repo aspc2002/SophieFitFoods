@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { CookieConsent } from "@/components/CookieConsent";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { WaitlistPopup } from "@/components/WaitlistPopup";
 import { JsonLd } from "@/components/ui";
 import { site } from "@/content/site";
 import { absolute, pageMeta } from "@/lib/metadata";
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main" tabIndex={-1} className="outline-none">{children}</main>
         <Footer />
         <CookieConsent />
+        <WaitlistPopup />
         <JsonLd
           data={{
             "@context": "https://schema.org",

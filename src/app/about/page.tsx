@@ -76,7 +76,7 @@ export default function AboutPage() {
           </blockquote>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <ButtonLink href="/recipes">Explore recipes</ButtonLink>
-            <ButtonLink href="/#diet-planner" style="outline">Join the Diet Planner list</ButtonLink>
+            <ButtonLink href="/#diet-planner" style="outline">Join the Diet Planner waitlist</ButtonLink>
           </div>
         </div>
       </section>

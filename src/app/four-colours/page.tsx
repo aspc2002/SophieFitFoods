@@ -81,7 +81,7 @@ export default function FourColoursPage() {
             <p className="mt-5 max-w-[52ch] text-lead">Every recipe has a little plate that shows which colours are inside. Start with one that makes you hungry.</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/recipes">Explore recipes</ButtonLink>
-              <ButtonLink href="/#diet-planner" style="outline">Join the Diet Planner list</ButtonLink>
+              <ButtonLink href="/#diet-planner" style="outline">Join the Diet Planner waitlist</ButtonLink>
             </div>
           </div>
         </div>

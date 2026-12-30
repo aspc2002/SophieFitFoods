@@ -19,7 +19,7 @@ export async function POST(req: Request) {
 
   const provider = newsletterProvider();
   if (!provider)
-    return reply(req, 503, { error: "not_configured", message: "The early-access list isn’t open just yet, so your details have not been saved. Please come back soon." });
+    return reply(req, 503, { error: "not_configured", message: "The waitlist isn’t open just yet, so your details have not been saved. Please come back soon." });
 
   try {
     const status = await provider.subscribe({

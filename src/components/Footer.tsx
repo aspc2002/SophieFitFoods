@@ -25,7 +25,7 @@ export function Footer() {
           <h2 className="font-serif text-lg">Explore</h2>
           <ul className="mt-3">
             {navigation.map((n) => <li key={n.href}><Link href={n.href} className={link}>{n.label}</Link></li>)}
-            <li><Link href="/#diet-planner" className={link}>Join the early-access list</Link></li>
+            <li><Link href="/#diet-planner" className={link}>Join the waitlist</Link></li>
           </ul>
         </nav>
         <nav aria-label="Legal">

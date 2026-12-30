@@ -19,7 +19,7 @@ export default function PrivacyPage() {
       <p>You can contact us about privacy using the email above or our <Link href="/contact" className="text-link">contact page</Link>.</p>
 
       <h2>What we collect and why</h2>
-      <p><strong>The early-access list.</strong> If you join, we collect your first name and email address. We also record the date, the page you used and the wording you agreed to, so that we can show you gave permission. We use this to email you about Sophie’s Diet Planner, recipes and healthy eating ideas.</p>
+      <p><strong>The waitlist.</strong> If you join, we collect your first name and email address. We also record the date, the page you used and the wording you agreed to, so that we can show you gave permission. We use this to email you about Sophie’s Diet Planner, recipes and healthy eating ideas.</p>
       <p>The wording is: “{consent.text}”</p>
       <p>The legal basis is your consent (Article 6(1)(a) of the GDPR and UK GDPR, and Article 21 of Spain’s LSSI). The box is never ticked for you.</p>
       <p><strong>The contact form.</strong> We collect your name, email address, subject and message so that we can reply. The legal basis is our legitimate interest in answering people who write to us, or taking steps at your request before a contract. Please don’t send us medical details.</p>
