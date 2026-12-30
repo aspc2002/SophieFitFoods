@@ -28,9 +28,9 @@ export function OwnerDetails() {
     <>
       <ul>
         <li>Trading name: {site.name}</li>
-        {rows.map(([k, v, required]) => (v || required) && <li key={k}>{k}: {v || "to be added before launch"}</li>)}
+        {rows.map(([k, v, required]) => (v || required) && <li key={k}>{k}: {v || "to be added"}</li>)}
       </ul>
-      {missing && <p className="rounded-md bg-fats-pale px-4 py-3">This website is being prepared for launch. Full business details will appear here before any sign-ups open.</p>}
+      {missing && <p className="rounded-md bg-fats-pale px-4 py-3">This website is being prepared for launch, and our full business details will be added here.</p>}
     </>
   );
 }
