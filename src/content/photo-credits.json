@@ -216,13 +216,6 @@
     "source": "https://www.flickr.com/photos/stone-soup/20152595482",
     "license": "https://creativecommons.org/licenses/by/2.0/"
   },
-  "tofu": {
-    "title": "tofu with spiced yoghurt",
-    "author": "jules",
-    "authorUrl": "https://www.flickr.com/people/stone-soup/",
-    "source": "https://www.flickr.com/photos/stone-soup/4643496789",
-    "license": "https://creativecommons.org/licenses/by/2.0/"
-  },
   "yoghurt-jar": {
     "title": "yoghurt-3",
     "author": "jules",
@@ -249,6 +242,13 @@
     "author": "jules",
     "authorUrl": "https://www.flickr.com/people/stone-soup/",
     "source": "https://www.flickr.com/photos/stone-soup/6274865341",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "oats": {
+    "title": "macadamia granola-3",
+    "author": "jules",
+    "authorUrl": "https://www.flickr.com/people/stone-soup/",
+    "source": "https://www.flickr.com/photos/stone-soup/8230277847",
     "license": "https://creativecommons.org/licenses/by/2.0/"
   }
 }

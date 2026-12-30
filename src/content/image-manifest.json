@@ -186,6 +186,15 @@
       1024
     ]
   },
+  "oats": {
+    "width": 1024,
+    "height": 681,
+    "widths": [
+      480,
+      800,
+      1024
+    ]
+  },
   "olives": {
     "width": 681,
     "height": 1024,
@@ -281,14 +290,6 @@
       480,
       800,
       1024
-    ]
-  },
-  "tofu": {
-    "width": 681,
-    "height": 1024,
-    "widths": [
-      480,
-      681
     ]
   },
   "white-bean-avocado-salad": {

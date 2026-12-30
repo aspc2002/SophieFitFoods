@@ -51,8 +51,8 @@ export const recipes: Recipe[] = [
     prepMinutes: 5,
     cookMinutes: 5,
     serves: 2,
-    categories: ["breakfast", "snacks", "vegetarian", "high-protein"],
-    colours: ["carbs", "fats", "protein"],
+    categories: ["breakfast", "snacks", "vegetarian"],
+    colours: ["carbs", "fats"],
     ingredients: ["50g jumbo rolled oats", "15g flaked almonds", "1 tsp olive oil", "1 tsp honey", "Pinch of ground cinnamon", "300g plain Greek yoghurt", "150g blueberries"],
     method: [
       "Put the oats and almonds in a dry frying pan over a medium heat. Stir for 3 minutes, until they smell toasty.",
@@ -60,7 +60,7 @@ export const recipes: Recipe[] = [
       "Divide the yoghurt between two glasses or bowls.",
       "Top with the oats, then the blueberries. Eat straight away while the oats are crunchy.",
     ],
-    balance: "Yoghurt brings the protein, oats and berries the carbohydrates and fibre, and almonds a little healthy fat.",
+    balance: "Yoghurt, oats and berries are all orange foods here, and the almonds add a little healthy fat. Add a boiled egg on the side for protein.",
     tip: "Make a bigger batch of the oats and keep them in an airtight jar for up to a week.",
   },
   {
@@ -84,7 +84,7 @@ export const recipes: Recipe[] = [
       "Dress the spinach with the remaining oil and a squeeze of lemon.",
       "Spoon the yoghurt onto two plates. Add the salmon and spinach, and serve with the sweet potato wedges.",
     ],
-    balance: "All four colours are here: sweet potato, spinach, olive oil and salmon.",
+    balance: "All four colours are here. Sweet potato and yoghurt are the carbohydrates, alongside spinach, olive oil and salmon.",
     tip: "Leave the skins on the sweet potatoes for more fibre and less work.",
   },
   {
@@ -106,7 +106,7 @@ export const recipes: Recipe[] = [
       "Add the chickpeas and cucumber and toss well.",
       "Fold through the rocket, crumble over the feta and finish with the pine nuts.",
     ],
-    balance: "Chickpeas do double duty here. They count as a carbohydrate and a protein, with plenty of fibre.",
+    balance: "Chickpeas are the carbohydrate, rocket and cucumber the vegetables, and pine nuts and olive oil the healthy fats. The feta brings the protein.",
     tip: "Packing it for lunch? Keep the rocket separate and add it just before eating.",
   },
   {
@@ -129,7 +129,7 @@ export const recipes: Recipe[] = [
       "Add the beans and simmer for 10 minutes more, until the sweet potato is tender and the sauce has thickened.",
       "Stir in the lime juice and season to taste. Spoon into bowls and top with the tofu.",
     ],
-    balance: "Sweet potato and beans give you fibre-rich carbohydrates, while beans and tofu supply the protein.",
+    balance: "Sweet potato and black beans give you fibre-rich carbohydrates, and the tofu supplies the protein.",
     tip: "It freezes well for up to three months. Add the tofu when you serve.",
   },
   {
@@ -187,7 +187,7 @@ export const recipes: Recipe[] = [
     cookMinutes: 35,
     serves: 4,
     categories: ["lunch", "dinner", "vegetarian", "fibre-rich"],
-    colours: ["carbs", "vegetables", "fats", "protein"],
+    colours: ["carbs", "vegetables", "fats"],
     ingredients: ["1 tbsp olive oil", "1 onion, chopped", "2 celery sticks, chopped", "2 garlic cloves, finely chopped", "150g dried green lentils, rinsed", "1.2 litres vegetable stock", "1 medium potato, diced", "3 courgettes, diced", "Juice of ½ lemon", "4 tsp green pesto (check it’s vegetarian)", "Black pepper"],
     method: [
       "Warm the oil in a large pan over a medium heat. Cook the onion and celery for 8 minutes until soft, then add the garlic for 1 minute.",
@@ -196,7 +196,7 @@ export const recipes: Recipe[] = [
       "Add the courgettes and cook for 7 minutes more, until the lentils and vegetables are tender.",
       "Stir in the lemon juice, season with pepper, and serve with a teaspoon of pesto on each bowl.",
     ],
-    balance: "Lentils bring both protein and fibre-rich carbohydrate, so this bowl is a meal in itself.",
+    balance: "Lentils and potato are the carbohydrates in this fibre-rich bowl. Add some grated cheese or a poached egg for protein.",
     tip: "Use a 400g tin of lentils if you’re short of time. Add it with the courgettes and halve the stock.",
   },
   {
@@ -211,7 +211,7 @@ export const recipes: Recipe[] = [
     extraTime: "Chill overnight",
     serves: 2,
     categories: ["breakfast", "vegetarian", "fibre-rich"],
-    colours: ["carbs", "fats", "protein"],
+    colours: ["carbs", "fats"],
     ingredients: ["80g rolled oats", "1 tbsp chia seeds", "½ tsp ground cinnamon", "250ml milk, or a fortified plant drink", "100g plain yoghurt", "1 ripe pear, coarsely grated", "4 soft prunes, chopped", "25g pecans, chopped"],
     method: [
       "Stir the oats, chia seeds and cinnamon together in a bowl.",
@@ -219,7 +219,7 @@ export const recipes: Recipe[] = [
       "Cover and chill overnight, or for at least 6 hours.",
       "Loosen with a splash of milk, divide between two glasses and top with the pecans.",
     ],
-    balance: "Oats, fruit and chia seeds are good sources of fibre. Yoghurt and milk add protein.",
+    balance: "Oats, fruit, milk and yoghurt are the carbohydrates, with healthy fats from the pecans and chia seeds.",
     tip: "It keeps in the fridge for up to two days.",
   },
   {
@@ -241,7 +241,7 @@ export const recipes: Recipe[] = [
       "Mix the quinoa with the vinegar and herbs, then fold in the roasted vegetables and any juices.",
       "Season, and scatter over the Brazil nuts.",
     ],
-    balance: "A generous helping of vegetables with a wholegrain base. Add an egg, some chicken or a few beans for more protein.",
+    balance: "A generous helping of vegetables with a wholegrain base. Add an egg, some chicken or a little feta for protein.",
   },
   {
     slug: "baked-salmon-broccoli-brown-rice",
@@ -318,7 +318,7 @@ export const recipes: Recipe[] = [
     cookMinutes: 20,
     serves: 2,
     categories: ["dinner", "vegetarian", "fibre-rich"],
-    colours: ["carbs", "vegetables", "fats", "protein"],
+    colours: ["carbs", "vegetables", "fats"],
     ingredients: ["1 tbsp olive oil", "1 onion, finely chopped", "2 garlic cloves, finely chopped", "Thumb-sized piece of ginger, grated", "1 tbsp medium curry powder", "400g tin chopped tomatoes", "400g tin chickpeas, drained and rinsed", "100g baby spinach", "Squeeze of lemon juice", "Plain yoghurt, to serve"],
     method: [
       "Warm the oil in a frying pan over a medium heat. Cook the onion for 8 minutes, until soft and golden.",
@@ -326,7 +326,7 @@ export const recipes: Recipe[] = [
       "Add the tomatoes and chickpeas. Simmer for 10 minutes, until thick and glossy.",
       "Add the lemon juice and season to taste. Serve with the spinach and a spoonful of yoghurt.",
     ],
-    balance: "Chickpeas provide the carbohydrate, fibre and protein. Add a little brown rice if you’re hungrier.",
+    balance: "Chickpeas are the carbohydrate here, with plenty of fibre, so there’s no need for rice. Add some chicken or tofu for protein.",
   },
   {
     slug: "lemon-hummus",
@@ -347,7 +347,7 @@ export const recipes: Recipe[] = [
       "With the motor running, add the cold water a spoonful at a time until smooth and light.",
       "Spoon into a bowl, drizzle with the olive oil and grind over some black pepper. Serve with the vegetable sticks.",
     ],
-    balance: "Chickpeas for fibre, tahini and olive oil for healthy fats, and vegetables for scooping.",
+    balance: "Chickpeas are the carbohydrate, tahini and olive oil the healthy fats, and there are vegetables for scooping.",
     tip: "It keeps in the fridge for up to three days.",
   },
   {
@@ -360,8 +360,8 @@ export const recipes: Recipe[] = [
     prepMinutes: 10,
     cookMinutes: 0,
     serves: 2,
-    categories: ["lunch", "vegetarian", "fibre-rich", "carb-conscious"],
-    colours: ["carbs", "vegetables", "fats", "protein"],
+    categories: ["lunch", "vegetarian", "fibre-rich"],
+    colours: ["carbs", "vegetables", "fats"],
     ingredients: ["400g tin cannellini beans, drained and rinsed", "100g baby spinach", "1 ripe avocado, diced", "30g whole almonds", "1 tbsp extra virgin olive oil", "1 tbsp lemon juice", "1 tsp Dijon mustard", "Black pepper"],
     method: [
       "Whisk the olive oil, lemon juice, mustard and some black pepper in a large bowl.",
@@ -369,7 +369,7 @@ export const recipes: Recipe[] = [
       "Gently fold in the spinach and avocado.",
       "Scatter over the almonds and serve.",
     ],
-    balance: "Beans cover carbohydrate and protein, and the avocado and almonds supply the healthy fats.",
+    balance: "Beans are the carbohydrate, and the avocado, almonds and olive oil supply the healthy fats. Add some tuna or an egg for protein.",
   },
   {
     slug: "broccoli-chilli-brown-rice",
@@ -391,7 +391,7 @@ export const recipes: Recipe[] = [
       "Add the garlic and chilli and cook for 1 minute.",
       "Stir in the rice, soy sauce and lemon juice until hot all the way through. Top with the seeds and serve straight away.",
     ],
-    balance: "A wholegrain and plenty of green. Add a fried egg or some tofu to bring in more protein.",
+    balance: "A wholegrain and plenty of green. Add a fried egg or some tofu to bring in protein.",
   },
 ];
 

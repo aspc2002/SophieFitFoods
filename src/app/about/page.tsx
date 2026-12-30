@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta({
   title: "About Sophie | Sophie FitFoods",
-  description: "Meet Sophie and read about her relaxed, balanced approach to food, carbohydrates and healthy eating after 40.",
+  description: "Meet Sophie, a French health coach in Spain, and read her story and her balanced approach to food, carbohydrates and eating well after 40.",
   path: "/about",
 });
 
@@ -22,6 +22,24 @@ export default function AboutPage() {
       </section>
 
       <section className="band bg-white">
+        <div className="wrap grid gap-6 lg:grid-cols-[0.6fr_1fr] lg:gap-20">
+          <h2 className="display text-title">{about.story.title}</h2>
+          <div className="prose-text max-w-[62ch] text-lead">{about.story.paragraphs.map((p) => <p key={p}>{p}</p>)}</div>
+        </div>
+      </section>
+
+      <section className="on-dark band bg-vegetables text-white">
+        <div className="wrap">
+          <h2 className="display max-w-[18ch] text-title">{about.different.title}</h2>
+          <p className="mt-7 max-w-[34ch] font-serif text-[clamp(1.4rem,1.1rem+1.2vw,2rem)] italic leading-[1.35]">{about.different.lead}</p>
+          <div className="mt-9 gap-16 text-lead lg:columns-2">
+            {about.different.paragraphs.map((p) => <p key={p} className="mb-5 break-inside-avoid">{p}</p>)}
+          </div>
+          <p className="mt-4 max-w-[60ch] border-t border-white/35 pt-6 text-lead font-semibold">{about.different.closing}</p>
+        </div>
+      </section>
+
+      <section className="band">
         <div className="wrap grid gap-14 lg:grid-cols-2 lg:gap-20">
           {about.sections.map((s) => (
             <div key={s.title}>
@@ -32,7 +50,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="grid lg:grid-cols-2">
+      <section className="grid bg-white lg:grid-cols-2">
         <Photo name="roasted-carrots" alt="Whole roasted carrots in a black cast-iron pan" sizes="(min-width: 1024px) 50vw, 100vw" className="h-[60vw] max-h-[30rem] w-full object-cover lg:h-full lg:max-h-none" />
         <div className="px-[clamp(1.25rem,4vw,2.5rem)] py-16 lg:max-w-[40rem] lg:py-28 lg:pl-20">
           <h2 className="font-serif text-[2.1rem] font-semibold leading-tight">{about.after40.title}</h2>
@@ -52,11 +70,7 @@ export default function AboutPage() {
 
       <section className="band">
         <div className="wrap max-w-[52rem]">
-          <h2 className="font-serif text-[2.1rem] font-semibold leading-tight">My story</h2>
-          <div className="prose-text mt-5 text-lead">
-            {(about.story.length ? about.story : [about.storyPending]).map((p) => <p key={p}>{p}</p>)}
-          </div>
-          <blockquote className="mt-14 border-t border-ink/20 pt-12">
+          <blockquote>
             <p className="font-serif text-[clamp(1.6rem,1.2rem+2vw,2.6rem)] italic leading-[1.25]">{about.closing.text}</p>
             <footer className="mt-5 font-serif text-2xl font-semibold">{about.closing.signature}</footer>
           </blockquote>

@@ -94,7 +94,7 @@ The limit is counted in memory by each server, so add your host's firewall or a 
 ## Before you launch
 
 - [ ] Fill in `legal` in `src/content/site.ts` (owner, address, email, and NIF if based in Spain)
-- [ ] Add Sophie's portrait and story
+- [ ] Add Sophie's portrait
 - [ ] Add social links
 - [ ] Connect the forms and send yourself a test
 - [ ] Have the privacy policy and legal notice checked by someone qualified

@@ -66,24 +66,6 @@ function Potato() {
   );
 }
 
-function Wheat() {
-  return (
-    <>
-      <path d="M0 62C2 30 0 0 0-44" stroke="#8f5220" strokeWidth="4" strokeLinecap="round" fill="none" />
-      {[-34, -18, -2, 14].flatMap((y) =>
-        [-1, 1].map((s) => (
-          <g key={`${y}${s}`} transform={`translate(${s * 9} ${y}) rotate(${s * 32})`}>
-            <ellipse rx="7" ry="13" fill="#ffe6b0" />
-            <path d="M0-10V10" stroke="#c98a35" strokeWidth="1.6" />
-          </g>
-        )),
-      )}
-      <ellipse cy="-52" rx="7" ry="13" fill="#ffe6b0" />
-      <path d="M0-62V-42" stroke="#c98a35" strokeWidth="1.6" />
-    </>
-  );
-}
-
 function Oats() {
   const flakes = [[-26, 4, 20], [-10, -8, -30], [8, 2, 60], [24, -6, 10], [-18, 18, 70], [2, 18, -10], [20, 14, 40], [-2, 32, 25], [36, 8, -40], [-36, 18, 0]];
   return flakes.map(([x, y, r], i) => (
@@ -238,6 +220,32 @@ function Egg() {
   );
 }
 
+function Yoghurt() {
+  return (
+    <>
+      <circle cx="5" cy="8" r="40" fill="#1b1f1c" opacity=".2" />
+      <circle r="40" fill="#5b8fb9" />
+      <circle r="34" fill="#fffdf8" />
+      <path d="M-22 6C-22-16 14-24 20-2C24 16-6 20-8 4C-8-4 4-6 6 1" stroke="#dfd9cb" strokeWidth="4" strokeLinecap="round" fill="none" />
+      {[[12, 16], [20, 8], [6, 21]].map(([x, y]) => (
+        <g key={x}><circle cx={x} cy={y} r="6.5" fill="#3f4a80" /><circle cx={x - 2} cy={y - 2} r="1.8" fill="#97a2d6" /></g>
+      ))}
+    </>
+  );
+}
+
+function Cheese() {
+  return (
+    <>
+      <path d="M-40 4L30-26C40-16 42-4 42 6V26L-40 30Z" fill="#1b1f1c" opacity=".2" transform="translate(5 8)" />
+      <path d="M-40 4L30-26C39-18 42-6 42 4Z" fill="#ffe9a6" />
+      <path d="M-40 4H42V26L-40 30Z" fill="#f5c84c" />
+      <circle cx="-14" cy="16" r="6" fill="#d9a62c" /><circle cx="12" cy="13" r="4.5" fill="#d9a62c" /><circle cx="28" cy="19" r="5" fill="#d9a62c" />
+      <ellipse cx="18" cy="-9" rx="6" ry="3" fill="#ecc968" />
+    </>
+  );
+}
+
 function Tofu() {
   return (
     <>
@@ -264,10 +272,13 @@ function Bean() {
 const food: Record<ColourKey, ReactNode> = {
   carbs: (
     <>
-      <At x={228} y={162} r={14} s={0.98}><Wheat /></At>
-      <At x={250} y={250} s={0.95}><Oats /></At>
-      <At x={140} y={248} r={-14} s={0.86}><Potato /></At>
-      <At x={186} y={180} r={-12} s={0.94}><Bread /></At>
+      <At x={128} y={256} r={-14} s={0.72}><Potato /></At>
+      <At x={255} y={120} s={0.72}><Oats /></At>
+      <At x={178} y={182} r={-12} s={0.88}><Bread /></At>
+      <At x={252} y={196} s={0.86}><Yoghurt /></At>
+      <At x={196} y={262} r={-20} s={0.86}><Bean /></At>
+      <At x={234} y={270} r={24} s={0.86}><Bean /></At>
+      <At x={270} y={256} r={-46} s={0.86}><Bean /></At>
     </>
   ),
   vegetables: (
@@ -293,9 +304,7 @@ const food: Record<ColourKey, ReactNode> = {
     <>
       <At x={444} y={348} s={0.9} r={-6}><Salmon /></At>
       <At x={348} y={358} r={-14} s={0.86}><Egg /></At>
-      <At x={352} y={440} r={-20} s={0.9}><Bean /></At>
-      <At x={338} y={474} r={30} s={0.9}><Bean /></At>
-      <At x={376} y={476} r={-50} s={0.9}><Bean /></At>
+      <At x={352} y={450} s={0.94}><Cheese /></At>
       <At x={420} y={424} s={0.94}><Tofu /></At>
     </>
   ),

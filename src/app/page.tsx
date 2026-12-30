@@ -138,6 +138,10 @@ export default function HomePage() {
           <div className="lg:pb-64">
             <h2 className="display text-title">{planner.title}</h2>
             <div className="prose-text mt-6 max-w-[52ch] text-lead">{planner.paragraphs.map((p) => <p key={p}>{p}</p>)}</div>
+            <div className="mt-9 max-w-[56ch] border-t border-white/35 pt-7">
+              <h3 className="font-serif text-[1.6rem] font-semibold">{planner.philosophy.title}</h3>
+              <div className="prose-text mt-3">{planner.philosophy.paragraphs.map((p) => <p key={p}>{p}</p>)}</div>
+            </div>
           </div>
           <NewsletterSignup />
         </div>

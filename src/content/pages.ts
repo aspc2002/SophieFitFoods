@@ -24,9 +24,9 @@ export const home = {
     ],
     often: {
       title: "Enjoy often",
-      subtitle: "Less processed and rich in fibre",
-      items: ["Oats and other wholegrains", "Potatoes with their skins", "Sweet potatoes", "Brown or wild rice", "Whole fruit", "Beans and lentils"],
-      note: "These arrive with fibre, vitamins and minerals, and they tend to keep you full for longer.",
+      subtitle: "Less processed, more nourishing",
+      items: ["Oats and other wholegrains", "Wholegrain bread", "Potatoes with their skins", "Sweet potatoes", "Brown or wild rice", "Whole fruit", "Beans, chickpeas and lentils", "Plain yoghurt and milk"],
+      note: "These bring vitamins and minerals, and most are rich in fibre too, which helps to keep you full for longer.",
     },
     sometimes: {
       title: "Enjoy now and then",
@@ -40,8 +40,8 @@ export const home = {
     text: "Our bodies change as we get older, and what we eat can support us through it. There are no miracle foods here, only good habits that add up.",
     topics: [
       { title: "Maintaining muscle", text: "We slowly lose muscle with age. Staying active and eating well both help you hold on to your strength." },
-      { title: "Getting enough protein", text: "Include a source of protein at each meal, such as eggs, fish, chicken, yoghurt, beans or tofu." },
-      { title: "Fibre and digestion", text: "Wholegrains, vegetables, fruit and pulses help to keep your digestion comfortable and regular." },
+      { title: "Getting enough protein", text: "Include a source of protein at each meal, such as eggs, fish, chicken, cheese or tofu. Yoghurt and beans count as carbohydrates." },
+      { title: "Fibre and digestion", text: "Wholegrains, vegetables, fruit, beans and lentils help to keep your digestion comfortable and regular." },
       { title: "Steady energy", text: "Regular, balanced meals can help you avoid running on empty and reaching for whatever is closest." },
       { title: "Bone health", text: "Calcium, vitamin D and protein all matter for bones, and so does weight-bearing movement like walking." },
       { title: "A varied diet", text: "Different foods bring different nutrients. Variety covers more ground than any single superfood." },
@@ -57,8 +57,8 @@ export const home = {
   sophie: {
     title: "Hello, I’m Sophie.",
     paragraphs: [
-      "I believe good food should make you feel good, both while you’re eating it and long afterwards.",
-      "I’d love to help you feel more relaxed about what goes on your plate. That means carbs without the guilt, vegetables you actually look forward to, and simple ideas you’ll want to cook again.",
+      "I was born in Avignon, in the south of France, and I now live in Spain. I have a Health Coaching diploma, specialised in nutrition.",
+      "Today, I want to share my knowledge, experience and love of food to help others, particularly those over 40, make healthier choices, feel better and enjoy food along the way.",
     ],
   },
   planner: {
@@ -67,21 +67,46 @@ export const home = {
       "Something exciting is coming. Sophie’s new Diet Planner is launching in early 2027, designed to make eating well after 40 simpler and more enjoyable.",
       "Join the early-access list and be among the first to hear when it launches.",
     ],
+    philosophy: {
+      title: "My philosophy",
+      paragraphs: [
+        "My philosophy behind Sophie FitFoods is that eating should always be a pleasure, but it is also about understanding how food works for our bodies.",
+        "Learning about nutrition, and particularly understanding carbohydrates and how they contribute to our daily energy intake, can help us make more informed food choices and work towards our weight goals.",
+        "It’s about discovering the relationship between what we eat and how it affects our bodies, without losing the pleasure of enjoying good food.",
+      ],
+    },
   },
 };
 
 /**
  * ABOUT SOPHIE
- * The wording below only expresses the brand's philosophy. It makes no claims about Sophie's life,
- * training or health. Sophie: replace any of it with your own words, and add your story to `story`.
+ * `story` and `different` are Sophie's own words. The other sections express the brand's philosophy
+ * and can be replaced at any time.
  */
 export const about = {
   title: "A little about Sophie.",
   intro:
     "I’m Sophie, and this is my corner of the internet for people who love food, are somewhere past 40, and are tired of being told what they can’t eat.",
-  /** Leave as [] until ready. Each entry becomes a paragraph under "My story". */
-  story: [] as string[],
-  storyPending: "I’m still writing this part, and I want to tell it properly. Come back soon to read my story in my own words.",
+  story: {
+    title: "My story",
+    paragraphs: [
+      "I was born in Avignon, a beautiful city in the south of France, and I now live in Spain, where both my boys were born.",
+      "Both of my sons have Type 1 diabetes, and supporting them has had a profound influence on my relationship with food and nutrition. It inspired me to create a booklet sharing what I had learned about the importance of healthy eating.",
+      "Through this journey, I discovered just how much the right food choices can contribute to our overall wellbeing. My passion for nutrition grew, leading me to gain a Health Coaching diploma, specialised in nutrition.",
+      "Today, I want to share my knowledge, experience and love of food to help others, particularly those over 40, make healthier choices, feel better and enjoy food along the way.",
+    ],
+  },
+  different: {
+    title: "What makes Sophie FitFoods different?",
+    lead: "Sophie FitFoods is about understanding food rather than simply following another diet.",
+    paragraphs: [
+      "I believe that eating should be one of life’s pleasures, but understanding what we eat and how it affects our bodies is equally important.",
+      "Through my Four Colours approach, I want to help people understand the role of carbohydrates, vegetables, fats and protein, and how to bring them together to create balanced meals.",
+      "I give particular attention to carbohydrates, helping people understand their content and how their intake can influence weight management.",
+      "Whether your goal is to lose weight, maintain your weight or gain weight, the idea is to give you the knowledge to make informed food choices.",
+    ],
+    closing: "Because I believe that when you understand food, you can enjoy it, appreciate it and make it work towards your goals.",
+  },
   sections: [
     {
       title: "How I approach nutrition",

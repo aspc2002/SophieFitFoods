@@ -1,3 +1,9 @@
+/**
+ * HOUSE RULE: which foods belong to which colour
+ *   Carbohydrates: yoghurt, milk, lentils, chickpeas and every kind of bean
+ *   Protein: cheese, fish, eggs, meat and tofu
+ * Keep to this in all copy and in the `colours` of every recipe.
+ */
 export type ColourKey = "carbs" | "vegetables" | "fats" | "protein";
 
 export interface FoodColour {
@@ -21,12 +27,12 @@ export const colours: FoodColour[] = [
     name: "Carbohydrates",
     short: "Carbs",
     summary: "Your body’s main source of energy, and a valuable source of fibre when you choose well.",
-    examples: ["Oats", "Potatoes", "Brown rice", "Wholegrain bread", "Fruit", "Beans and lentils"],
+    examples: ["Oats", "Potatoes", "Brown rice", "Wholegrain bread", "Fruit", "Yoghurt and milk", "Beans and lentils"],
     lead: "Carbohydrates are not the enemy. They fuel your day, and the best of them bring fibre, vitamins and real satisfaction to a meal.",
     sections: [
       {
         title: "What they are",
-        text: "Carbohydrates are the starches, sugars and fibre found in foods such as grains, potatoes, fruit, beans and milk. They are a whole family of foods, and they are not all alike.",
+        text: "Carbohydrates are the starches, sugars and fibre found in foods such as grains, potatoes, fruit, beans, lentils, yoghurt and milk. They are a whole family of foods, and they are not all alike.",
       },
       {
         title: "Why your body needs them",
@@ -35,6 +41,10 @@ export const colours: FoodColour[] = [
       {
         title: "Wholegrains and fibre",
         text: "Wholegrains keep the parts of the grain where most of the fibre and many of the nutrients are found. Look for the word “whole” near the top of the ingredients: wholemeal bread, brown rice, oats, rye, wholewheat pasta. Potatoes with their skins on, beans and whole fruit count too.",
+      },
+      {
+        title: "Yoghurt, milk, beans and lentils",
+        text: "It surprises many people, but these belong here too. Milk and yoghurt contain a natural sugar called lactose, and beans, chickpeas and lentils are rich in starch and fibre. They also provide some protein. On Sophie’s plate we count them as orange, so their carbohydrates don’t go unnoticed.",
       },
       {
         title: "How to include them",
@@ -49,7 +59,11 @@ export const colours: FoodColour[] = [
       { name: "Wholegrain bread", note: "Look for wholemeal, rye or seeded loaves.", photo: "bread", alt: "A rustic loaf of bread, sliced to show the crumb" },
       { name: "Potatoes", note: "Keep the skins on for extra fibre.", photo: "potatoes", alt: "Golden roast hasselback potatoes with thyme" },
       { name: "Sweet potatoes", note: "Naturally sweet and lovely roasted.", photo: "sweet-potatoes", alt: "Roasted sweet potato rounds topped with chopped pecans" },
-      { name: "Chickpeas and beans", note: "They bring fibre and protein together.", photo: "chickpeas", alt: "Cooked chickpeas in a sieve" },
+      { name: "Oats", note: "In porridge, muesli or granola.", photo: "oats", alt: "A glass jar of toasted oats and nuts" },
+      { name: "Brown rice", note: "A wholegrain with a nutty taste.", photo: "broccoli-brown-rice", alt: "Brown rice with broccoli in a dark bowl" },
+      { name: "Chickpeas and beans", note: "Starch and plenty of fibre.", photo: "chickpeas", alt: "Cooked chickpeas in a sieve" },
+      { name: "Lentils", note: "Good in soups, salads and stews.", photo: "lentils", alt: "Green lentils with goat’s cheese and mint" },
+      { name: "Yoghurt and milk", note: "Choose plain, with no added sugar.", photo: "yoghurt-jar", alt: "A glass jar of plain yoghurt beside two spoons" },
     ],
     tip: "Swap one refined carbohydrate for a wholegrain version this week. Just one is a good start.",
   },
@@ -131,7 +145,7 @@ export const colours: FoodColour[] = [
     name: "Protein",
     short: "Protein",
     summary: "The building blocks for muscle, and especially worth thinking about as we get older.",
-    examples: ["Fish", "Eggs", "Chicken", "Yoghurt", "Lentils", "Tofu"],
+    examples: ["Fish", "Eggs", "Chicken", "Meat", "Cheese", "Tofu"],
     lead: "Protein supports the muscles that carry you through life. It doesn’t have to mean steak, shakes or complicated sums.",
     sections: [
       {
@@ -148,16 +162,16 @@ export const colours: FoodColour[] = [
       },
       {
         title: "Plenty of sources to choose from",
-        text: "Fish, eggs, chicken and dairy are all good sources. So are beans, lentils and tofu, and most pulses bring fibre as well. Oily fish such as salmon and sardines also provide omega-3 fats.",
+        text: "Fish, eggs, chicken, meat, cheese and tofu are all good sources. Oily fish such as salmon and sardines also provide omega-3 fats.",
       },
     ],
     foods: [
       { name: "Fish", note: "Include an oily one, such as salmon.", photo: "salmon-avocado", alt: "Pieces of cooked salmon with lettuce and avocado" },
       { name: "Eggs", note: "Quick, affordable and versatile.", photo: "eggs", alt: "A box of fresh eggs" },
-      { name: "Beans and lentils", note: "Protein and fibre in one spoonful.", photo: "lentils", alt: "Green lentils with goat’s cheese and mint" },
-      { name: "Tofu", note: "Takes on any flavour you give it.", photo: "tofu", alt: "Golden pieces of tofu with a pot of yoghurt sauce" },
+      { name: "Chicken", note: "Grilled, roasted or in a tray bake.", photo: "spiced-chicken-bowl", alt: "Spiced grilled chicken strips on green salad leaves" },
+      { name: "Cheese", note: "Cottage cheese, feta or a little hard cheese.", photo: "cottage-cheese-blackberries", alt: "A bowl of cottage cheese with blackberries and cashew nuts" },
     ],
-    tip: "Look at your breakfast first. It is often the meal with the least protein, and eggs or yoghurt are easy to add.",
+    tip: "Look at your breakfast first. It is often the meal with the least protein, and eggs or cottage cheese are easy to add.",
   },
 ];
 

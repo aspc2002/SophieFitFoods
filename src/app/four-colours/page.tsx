@@ -50,7 +50,7 @@ export default function FourColoursPage() {
               <ul className="grid grid-cols-2 gap-x-4 gap-y-7 lg:grid-cols-4 lg:gap-6">
                 {c.foods.map((f) => (
                   <li key={f.name}>
-                    <Photo name={f.photo} alt={f.alt} sizes="(min-width: 1024px) 290px, 50vw" className={`aspect-square w-full rounded-lg object-cover ${f.photo === "tofu" ? "object-bottom" : ""}`} />
+                    <Photo name={f.photo} alt={f.alt} sizes="(min-width: 1024px) 290px, 50vw" className={`aspect-square w-full rounded-lg object-cover ${f.photo === "cottage-cheese-blackberries" ? "object-right" : ""}`} />
                     <h3 className="mt-3 font-serif text-xl font-semibold leading-snug">{f.name}</h3>
                     <p className="text-[0.975rem]">{f.note}</p>
                   </li>
