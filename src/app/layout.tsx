@@ -42,6 +42,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <CookieConsent />
         <WaitlistPopup />
+        {/* Cloudflare Web Analytics: counts visits without cookies. The token is public. */}
+        {process.env.NODE_ENV === "production" && (
+          <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cf397f8709034f83b7eee2e381a48fc3"}' />
+        )}
         <JsonLd
           data={{
             "@context": "https://schema.org",

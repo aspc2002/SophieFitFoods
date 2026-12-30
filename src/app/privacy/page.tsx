@@ -24,6 +24,7 @@ export default function PrivacyPage() {
       <p>The legal basis is your consent (Article 6(1)(a) of the GDPR and UK GDPR, and Article 21 of Spain’s LSSI). The box is never ticked for you.</p>
       <p><strong>The contact form.</strong> We collect your name, email address, subject and message so that we can reply. The legal basis is our legitimate interest in answering people who write to us, or taking steps at your request before a contract. Please don’t send us medical details.</p>
       <p><strong>Security.</strong> When a form is sent, our server briefly uses your IP address to block spam and repeated attempts. This is held in temporary memory and isn’t added to your contact record. Our hosting provider may also keep standard technical logs, including IP addresses, to keep the service secure. The legal basis is our legitimate interest in protecting the website.</p>
+      <p><strong>Visit counts.</strong> We use Cloudflare Web Analytics to see how many visits the site gets, which pages are viewed and where visitors come from. It doesn’t use cookies or store anything on your device, and we only see totals. Your browser sends this information to Cloudflare, which also receives technical information such as your IP address. The legal basis is our legitimate interest in knowing which pages are useful. Read <a className="text-link" href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer" target="_blank">Cloudflare’s privacy policy</a>.</p>
       {analytics && <p><strong>Visitor statistics.</strong> If you accept analytics cookies, Google Analytics collects information about how you use the site. The legal basis is your consent. See our <Link href="/cookies" className="text-link">cookie policy</Link>.</p>}
 
       <h2>Unsubscribing</h2>
@@ -36,7 +37,7 @@ export default function PrivacyPage() {
       </ul>
 
       <h2>Who we share it with</h2>
-      <p>We use trusted companies to run the website and send emails. They act on our instructions and may only use your details to provide that service. They are our website hosting provider and our email provider{analytics ? ", and Google for visitor statistics if you accept them" : ""}. We don’t sell or rent personal data.</p>
+      <p>We use trusted companies to run the website and send emails. They act on our instructions and may only use your details to provide that service. They are our website hosting provider, our email provider, Cloudflare for visit counts{analytics ? ", and Google for visitor statistics if you accept them" : ""}. We don’t sell or rent personal data.</p>
       {waitlistSheetUrl && <p>The waitlist is stored in a private Google Sheet. When you join, your browser sends your details directly to Google, which also receives technical information such as your IP address. Google may process data outside the UK and European Economic Area. Read <a className="text-link" href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google’s privacy policy</a>.</p>}
       <p>If a provider handles data outside the UK or European Economic Area, we rely on recognised safeguards, such as an adequacy decision or standard contractual clauses.</p>
 

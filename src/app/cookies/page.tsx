@@ -29,6 +29,7 @@ export default function CookiesPage() {
       ) : (
         <>
           <p className="mt-4">We don’t use analytics, advertising or social media tracking cookies. Our fonts and pictures are stored on our own website, so loading a page doesn’t send requests to advertising or font companies.</p>
+          <p>We count visits with Cloudflare Web Analytics, which doesn’t use cookies or your browser’s storage.</p>
           <p>Our hosting provider may use strictly necessary cookies to keep the service secure.</p>
           <p>If we add optional cookies in future, we will ask first. They will stay off unless you accept, and refusing will be just as easy.</p>
         </>
