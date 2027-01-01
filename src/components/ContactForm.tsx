@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
+import { site } from "@/content/site";
 import { validateContact, type ContactInput } from "@/lib/validation";
 import { BotTrap, Field, FormMessage } from "./fields";
 import { buttonClass } from "./ui";
@@ -12,7 +13,7 @@ export function ContactForm() {
     endpoint: "/api/contact",
     read: (f) => ({ name: f.get("name"), email: f.get("email"), subject: f.get("subject"), message: f.get("message") }),
     validate: validateContact,
-    notConnected: "Our contact form isn’t switched on yet, so your message has not been sent. Please come back soon.",
+    notConnected: "Our contact form isn’t switched on yet, so your message has not been sent. Please email " + site.legal.contactEmail + " instead.",
   });
   const done = useRef<HTMLDivElement>(null);
   useEffect(() => { if (state === "done") done.current?.focus(); }, [state]);
@@ -28,7 +29,7 @@ export function ContactForm() {
 
   return (
     <form noValidate onSubmit={onSubmit} aria-label="Contact Sophie FitFoods" className="relative grid gap-5 rounded-lg bg-white p-6 shadow-card sm:p-9">
-      {!formsConnected && <p className="rounded-md bg-fats/25 px-4 py-3">This form will be switched on very soon.</p>}
+      {!formsConnected && <p className="rounded-md bg-fats/25 px-4 py-3">This form isn’t switched on yet. Please email <a className="text-link break-words" href={`mailto:${site.legal.contactEmail}`}>{site.legal.contactEmail}</a> instead.</p>}
       <div className="grid gap-5 sm:grid-cols-2">
         <Field id="c-name" name="name" label="Name" autoComplete="name" maxLength={100} error={errors.name} onChange={() => clear("name")} />
         <Field id="c-email" name="email" type="email" inputMode="email" label="Email" autoComplete="email" maxLength={254} error={errors.email} onChange={() => clear("email")} />

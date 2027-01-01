@@ -34,7 +34,7 @@ export function HowToReachUs() {
   const links = site.social.filter((s) => s.url);
   return (
     <>
-      {email && <><a className="text-link" href={`mailto:${email}`}>{email}</a>, or </>}
+      {email && <>an email to <a className="text-link" href={`mailto:${email}`}>{email}</a>, or </>}
       a private message on{" "}
       {links.map((s, i) => (
         <span key={s.name}>{i > 0 && " or "}<a className="text-link" href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a></span>

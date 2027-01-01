@@ -104,8 +104,7 @@ The limit is counted in memory by each server, so add your host's firewall or a 
 
 ## Before you launch
 
-- [ ] Add a contact email to `legal` in `src/content/site.ts`
-- [ ] Before selling anything, add the owner, address and NIF there too
+- [ ] Before selling anything, add the owner, address and NIF to `legal` in `src/content/site.ts`
 - [ ] Add social links
 - [ ] Connect the forms and send yourself a test
 - [ ] Have the privacy policy and legal notice checked by someone qualified

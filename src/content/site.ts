@@ -25,14 +25,14 @@ export const site = {
   ],
 
   /**
-   * Blank on purpose: Sophie isn't a registered business yet, and the site says so.
-   * Fill these in before selling anything. A contact email is worth adding sooner.
+   * The name, tax ID and address are blank on purpose: Sophie isn't a registered business yet,
+   * and the site says so. Fill them in before selling anything.
    */
   legal: {
     ownerName: "",
     taxId: "",
     postalAddress: "",
-    contactEmail: "",
+    contactEmail: "sophiefitfoods@outlook.com",
     policiesUpdated: "1 January 2027",
   },
 };
