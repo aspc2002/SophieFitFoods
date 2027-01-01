@@ -1,5 +1,4 @@
 import { Photo } from "@/components/Photo";
-import { PortraitPlaceholder } from "@/components/PortraitPlaceholder";
 import { ButtonLink } from "@/components/ui";
 import { about } from "@/content/pages";
 import { pageMeta } from "@/lib/metadata";
@@ -18,7 +17,7 @@ export default function AboutPage() {
           <h1 className="display text-hero">{about.title}</h1>
           <p className="mt-7 max-w-[34ch] font-serif text-[clamp(1.3rem,1.1rem+0.9vw,1.75rem)] italic leading-[1.4]">{about.intro}</p>
         </div>
-        <PortraitPlaceholder id="sophie-about" className="aspect-[4/5] w-full md:max-h-[42rem]" />
+        <Photo name="sophie" priority alt="Sophie, smiling gently, with long wavy brown hair and a mustard top, in a wooden kitchen" sizes="(min-width: 30rem) 30rem, 100vw" className="aspect-[4/5] w-full max-w-[30rem] rounded-lg object-cover object-top md:justify-self-end" />
       </section>
 
       <section className="band bg-white">

@@ -2,7 +2,6 @@ import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { Photo } from "@/components/Photo";
 import { Plate } from "@/components/Plate";
 import { PlateExplorer } from "@/components/PlateExplorer";
-import { PortraitPlaceholder } from "@/components/PortraitPlaceholder";
 import { RecipeCard } from "@/components/RecipeCard";
 import { ButtonLink, SectionHeading } from "@/components/ui";
 import { plateNote } from "@/content/colours";
@@ -130,7 +129,7 @@ export default function HomePage() {
       {/* Meet Sophie */}
       <section className="band bg-white">
         <div className="wrap grid items-center gap-12 md:grid-cols-[0.85fr_1fr] lg:gap-24">
-          <PortraitPlaceholder id="sophie-home" className="aspect-[4/5] w-full max-w-[30rem]" />
+          <Photo name="sophie" alt="Sophie, smiling gently, with long wavy brown hair and a mustard top, in a wooden kitchen" sizes="(min-width: 30rem) 30rem, 100vw" className="aspect-[4/5] w-full max-w-[30rem] rounded-lg object-cover object-top" />
           <div>
             <h2 className="display text-title">{sophie.title}</h2>
             <div className="prose-text mt-6 max-w-[55ch] text-lead">{sophie.paragraphs.map((p) => <p key={p}>{p}</p>)}</div>

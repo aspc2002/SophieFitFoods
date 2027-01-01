@@ -34,7 +34,7 @@ and `CONTACT_PROVIDER=file` in `.env.local`. Entries are saved in the `.data` fo
 
 **Add a recipe:** copy a block in `recipes.ts`, change it, and give it the highest `order` number.
 **Swap a photo:** put a new `.jpg` in `photos/` with the same name, run `npm run images`, and update
-`src/content/photo-credits.json`. **Add Sophie's portrait:** see `src/components/PortraitPlaceholder.tsx`.
+`src/content/photo-credits.json`. **Sophie's portrait** is `photos/sophie.jpg` and needs no credit.
 
 ## Publish it
 
@@ -105,7 +105,6 @@ The limit is counted in memory by each server, so add your host's firewall or a 
 ## Before you launch
 
 - [ ] Fill in `legal` in `src/content/site.ts` (owner, address, email, and NIF if based in Spain)
-- [ ] Add Sophie's portrait
 - [ ] Add social links
 - [ ] Connect the forms and send yourself a test
 - [ ] Have the privacy policy and legal notice checked by someone qualified
