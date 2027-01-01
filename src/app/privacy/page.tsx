@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { HowToReachUs, LegalPage, OwnerDetails } from "@/components/LegalPage";
-import { consent, waitlistSheetUrl } from "@/content/site";
+import { consent, contactFormUrl, waitlistSheetUrl } from "@/content/site";
 import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta({
@@ -10,7 +10,7 @@ export const metadata = pageMeta({
 });
 
 /** The contact form only sends anything on a build with a server. */
-const contactForm = !process.env.NEXT_PUBLIC_STATIC_EXPORT || Boolean(process.env.NEXT_PUBLIC_API_BASE_URL);
+const contactForm = Boolean(contactFormUrl) || !process.env.NEXT_PUBLIC_STATIC_EXPORT || Boolean(process.env.NEXT_PUBLIC_API_BASE_URL);
 const analytics = Boolean(process.env.NEXT_PUBLIC_GA_ID);
 
 export default function PrivacyPage() {
@@ -25,10 +25,10 @@ export default function PrivacyPage() {
       <p>The wording is: “{consent.text}”</p>
       <p>The legal basis is your consent (Article 6(1)(a) of the GDPR and UK GDPR, and Article 21 of Spain’s LSSI). The box is never ticked for you.</p>
       {contactForm
-        ? <p><strong>The contact form.</strong> We collect your name, email address, subject and message so that we can reply. The legal basis is our legitimate interest in answering people who write to us. Please don’t send us medical details.</p>
+        ? <p><strong>The contact form.</strong> We collect your name, email address, subject and message so that we can reply. The legal basis is our legitimate interest in answering people who write to us.{contactFormUrl && " Google passes your message to our email inbox."} Please don’t send us medical details.</p>
         : <p><strong>The contact form.</strong> It isn’t switched on yet, so nothing you type there is sent to us or stored.</p>}
       <p><strong>Emails and social media messages.</strong> If you write to us, we see your email address or profile name and what you write, and use them to reply. The legal basis is our legitimate interest in answering you. Our email is provided by Microsoft Outlook. If you use a social network, its own privacy policy also applies.</p>
-      <p><strong>Security.</strong> The company that hosts our website receives your IP address when you visit, and may keep it in technical logs to keep the service secure. The legal basis is our legitimate interest in protecting the website.{contactForm && " When you send a form, our server also uses your IP address briefly to block spam."}</p>
+      <p><strong>Security.</strong> The company that hosts our website receives your IP address when you visit, and may keep it in technical logs to keep the service secure. The legal basis is our legitimate interest in protecting the website.{contactForm && !contactFormUrl && " When you send a form, our server also uses your IP address briefly to block spam."}</p>
       <p><strong>Visit counts.</strong> We use Cloudflare Web Analytics to see how many visits the site gets, which pages are viewed and where visitors come from. It doesn’t use cookies or store anything on your device, and we only see totals. Your browser sends this information to Cloudflare, which also receives technical information such as your IP address. The legal basis is our legitimate interest in knowing which pages are useful.</p>
       {analytics && <p><strong>Visitor statistics.</strong> If you accept analytics cookies, Google Analytics collects information about how you use the site. The legal basis is your consent. See our <Link href="/cookies" className="text-link">cookie policy</Link>.</p>}
 

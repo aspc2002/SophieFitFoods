@@ -97,6 +97,11 @@ Set `CONTACT_PROVIDER=brevo`, `BREVO_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_F
 
 Test both forms yourself after switching them on. `.env.example` explains every setting.
 
+### Contact form by email (works on GitHub Pages)
+
+Create a project at script.google.com, paste `google-sheet/Contact.gs`, deploy it as a web app (**Me** / **Anyone**)
+and put the `/exec` link in `contactFormUrl` in `src/content/site.ts`. Keep it separate from the waitlist script.
+
 ## Spam protection
 
 Both forms use a hidden trap field, a minimum fill time, an origin check and a limit on attempts per visitor.

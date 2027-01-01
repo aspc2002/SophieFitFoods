@@ -66,6 +66,13 @@ export const waitlistSheetUrl = process.env.NEXT_PUBLIC_WAITLIST_SHEET_URL ??
   "https://script.google.com/macros/s/AKfycbyTqlE4mIMzCyPkRk1aiRLC5LLlnWId_kG6qwFl15o-AJQX9zXRLjSVL5ptVJxFN8y1/exec";
 
 /**
+ * CONTACT FORM
+ * The web app link for google-sheet/Contact.gs, which emails messages to Sophie. Public by design.
+ * While it is "", the form uses the website's own server, or asks people to email if there isn't one.
+ */
+export const contactFormUrl = process.env.NEXT_PUBLIC_CONTACT_FORM_URL ?? "";
+
+/**
  * The exact sentence people agree to when they join the list. It is stored with each signup.
  * If you change the wording, change the version too, so you can prove who agreed to what,
  * and copy both into google-sheet/Code.gs and the script in the Google Sheet.
