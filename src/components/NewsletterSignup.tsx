@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { consent, waitlistSheetUrl } from "@/content/site";
 import { validateNewsletter, type NewsletterInput } from "@/lib/validation";
+import { SocialLinks } from "./SocialLinks";
 import { BotTrap, Field, FieldError, FormMessage } from "./fields";
 import { buttonClass } from "./ui";
 import { formsConnected, useForm } from "./useForm";
@@ -30,7 +31,7 @@ export function NewsletterSignup({ inPopup = false }: { inPopup?: boolean }) {
 
   if (state === "done") {
     return (
-      <div ref={done} tabIndex={-1} role="status" className={`rounded-lg bg-white text-ink outline-none ${inPopup ? "" : "p-8 sm:p-10"}`}>
+      <div ref={done} tabIndex={-1} role="status" className={`self-start rounded-lg bg-white text-ink outline-none ${inPopup ? "" : "p-8 sm:p-10"}`}>
         {result === "pending" ? (
           <>
             <h3 className="display text-3xl">Almost there!</h3>
@@ -40,6 +41,8 @@ export function NewsletterSignup({ inPopup = false }: { inPopup?: boolean }) {
           <>
             <h3 className="display text-3xl">You’re on the list!</h3>
             <p className="mt-4 text-lead">Thank you for joining Sophie FitFoods. We’ll be in touch with the latest news about Sophie’s Diet Planner.</p>
+            <p className="mt-6 font-semibold">Follow Sophie while you wait:</p>
+            <SocialLinks className="mt-3" />
           </>
         )}
       </div>

@@ -7,27 +7,22 @@ const icons: Record<string, string> = {
   YouTube: "M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15V9l5.2 3L10 15z",
 };
 
-/** Profiles without a link yet are shown as "coming soon", never as a dead link. */
-export function SocialLinks() {
-  const anyMissing = site.social.some((s) => !s.url);
+/** Sophie's profiles with their @names. Networks without a link in site.ts are left out. */
+export function SocialLinks({ className = "" }: { className?: string }) {
   return (
-    <div>
-      <ul className="flex flex-wrap gap-2">
-        {site.social.map(({ name, url }) => {
-          const icon = <svg viewBox="0 0 24 24" className="size-5" fill="currentColor" fillRule="evenodd" aria-hidden="true"><path d={icons[name]} /></svg>;
-          const shape = "grid size-11 place-items-center rounded-md border border-current/30";
-          return (
-            <li key={name}>
-              {url ? (
-                <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`${name} (opens in a new tab)`} className={`${shape} transition-colors hover:bg-white hover:text-ink`}>{icon}</a>
-              ) : (
-                <span className={`${shape} opacity-60`} role="img" aria-label={`${name}, coming soon`} title={`${name}: coming soon`}>{icon}</span>
-              )}
-            </li>
-          );
-        })}
-      </ul>
-      {anyMissing && <p className="mt-3 text-sm opacity-75">Social links coming soon.</p>}
-    </div>
+    <ul className={`flex flex-wrap gap-3 ${className}`}>
+      {site.social.filter((s) => s.url).map(({ name, url }) => (
+        <li key={name}>
+          <a href={url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-3 rounded-md border border-current/40 py-2 pl-3 pr-4 transition-colors hover:bg-white hover:text-ink">
+            <svg viewBox="0 0 24 24" className="size-6 shrink-0" fill="currentColor" fillRule="evenodd" aria-hidden="true"><path d={icons[name]} /></svg>
+            <span className="leading-tight">
+              <span className="block text-[0.8rem]">{name}</span>
+              <span className="block font-semibold">{site.socialHandle}</span>
+            </span>
+            <span className="sr-only">(opens in a new tab)</span>
+          </a>
+        </li>
+      ))}
+    </ul>
   );
 }

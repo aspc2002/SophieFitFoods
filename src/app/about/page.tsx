@@ -1,4 +1,5 @@
 import { Photo } from "@/components/Photo";
+import { SocialLinks } from "@/components/SocialLinks";
 import { ButtonLink } from "@/components/ui";
 import { about } from "@/content/pages";
 import { pageMeta } from "@/lib/metadata";
@@ -77,6 +78,8 @@ export default function AboutPage() {
             <ButtonLink href="/recipes">Explore recipes</ButtonLink>
             <ButtonLink href="/#diet-planner" style="outline">Join the Diet Planner waitlist</ButtonLink>
           </div>
+          <h2 className="mt-12 border-t border-ink/20 pt-8 font-serif text-[1.45rem] font-semibold">Follow me on social media</h2>
+          <SocialLinks className="mt-4" />
         </div>
       </section>
     </>

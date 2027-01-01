@@ -16,6 +16,9 @@ export const site = {
     .replace(/^http:\/\/(?!localhost)/, "https://"),
   plannerLaunch: "early 2027",
 
+  /** The @name used on every network below. */
+  socialHandle: "@sophiefitfoods",
+
   /** Paste full profile links, for example "https://www.tiktok.com/@yourname". */
   social: [
     { name: "TikTok", url: "https://www.tiktok.com/@sophiefitfoods" },

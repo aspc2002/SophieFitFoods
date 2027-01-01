@@ -1,5 +1,6 @@
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { Photo } from "@/components/Photo";
+import { SocialLinks } from "@/components/SocialLinks";
 import { Plate } from "@/components/Plate";
 import { PlateExplorer } from "@/components/PlateExplorer";
 import { RecipeCard } from "@/components/RecipeCard";
@@ -134,6 +135,8 @@ export default function HomePage() {
             <h2 className="display text-title">{sophie.title}</h2>
             <div className="prose-text mt-6 max-w-[55ch] text-lead">{sophie.paragraphs.map((p) => <p key={p}>{p}</p>)}</div>
             <ButtonLink href="/about" style="outline" className="mt-8">More about Sophie</ButtonLink>
+            <h3 className="mt-10 border-t border-ink/20 pt-7 font-serif text-[1.45rem] font-semibold">Follow me on social media</h3>
+            <SocialLinks className="mt-4" />
           </div>
         </div>
       </section>
