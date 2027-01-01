@@ -25,15 +25,15 @@ export const site = {
   ],
 
   /**
-   * Required by law (GDPR, and Spain's LSSI if the business is based there).
-   * Fill these in before promoting the site or collecting any emails.
+   * Blank on purpose: Sophie isn't a registered business yet, and the site says so.
+   * Fill these in before selling anything. A contact email is worth adding sooner.
    */
   legal: {
     ownerName: "",
     taxId: "",
     postalAddress: "",
     contactEmail: "",
-    policiesUpdated: "30 December 2026",
+    policiesUpdated: "1 January 2027",
   },
 };
 

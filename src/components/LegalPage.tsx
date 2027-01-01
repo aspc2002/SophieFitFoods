@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { site } from "@/content/site";
 
@@ -14,23 +15,30 @@ export function LegalPage({ title, intro, children, dated = true }: { title: str
   );
 }
 
-/** Business details from site.ts. Missing ones are clearly marked rather than invented. */
+/** Who runs the site. Until business details are added in site.ts, it says plainly that there is no business yet. */
 export function OwnerDetails() {
   const { ownerName, taxId, postalAddress, contactEmail } = site.legal;
-  const rows: [string, string, boolean][] = [
-    ["Owner", ownerName, true],
-    ["Tax ID (NIF)", taxId, false],
-    ["Address", postalAddress, true],
-    ["Email", contactEmail, true],
-  ];
-  const missing = rows.some(([, v, required]) => required && !v);
+  const rows = [["Owner", ownerName], ["Tax ID (NIF)", taxId], ["Address", postalAddress], ["Email", contactEmail]].filter(([, v]) => v);
   return (
     <>
-      <ul>
-        <li>Trading name: {site.name}</li>
-        {rows.map(([k, v, required]) => (v || required) && <li key={k}>{k}: {v || "to be added"}</li>)}
-      </ul>
-      {missing && <p className="rounded-md bg-fats-pale px-4 py-3">This website is being prepared for launch, and our full business details will be added here.</p>}
+      <p>{site.name} is a personal project run by Sophie, who lives in Spain. You can read more on the <Link href="/about" className="text-link">About page</Link>.</p>
+      {!ownerName && <p>It isn’t a registered business, and nothing is sold on this website at the moment. We’ll add full business details here before anything goes on sale.</p>}
+      {rows.length > 0 && <ul>{rows.map(([k, v]) => <li key={k}>{k}: {v}</li>)}</ul>}
+    </>
+  );
+}
+
+/** The ways to reach Sophie that really work today. */
+export function HowToReachUs() {
+  const email = site.legal.contactEmail;
+  const links = site.social.filter((s) => s.url);
+  return (
+    <>
+      {email && <><a className="text-link" href={`mailto:${email}`}>{email}</a>, or </>}
+      a private message on{" "}
+      {links.map((s, i) => (
+        <span key={s.name}>{i > 0 && " or "}<a className="text-link" href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a></span>
+      ))}
     </>
   );
 }
