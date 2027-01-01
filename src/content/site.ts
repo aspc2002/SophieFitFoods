@@ -50,7 +50,7 @@ export const plannerLink = { label: "Diet Planner", href: "/#diet-planner" };
 /** The pop-up that invites visitors to join the waitlist. */
 export const waitlistPopup = {
   title: "It’s not about cutting carbs. It’s about how much.",
-  text: "Sophie’s new Diet Planner is all about counting your carbs, so you can enjoy them in the amount that suits you. It launches in early 2027.",
+  text: "In her new Diet Planner, Sophie counts the carbs for you, so you can simply enjoy your food. It launches in early 2027.",
   delaySeconds: 4,
   /** Pages where it never appears. */
   notOn: ["/contact", "/privacy", "/cookies", "/legal", "/photo-credits"],

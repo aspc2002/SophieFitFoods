@@ -87,7 +87,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Counting carbs */}
+      {/* Sophie counts the carbs */}
       <section id="count-carbs" className="band bg-white">
         <div className="wrap">
           <SectionHeading title={counting.title} className="max-w-3xl">{counting.text}</SectionHeading>

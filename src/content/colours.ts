@@ -48,7 +48,7 @@ export const colours: FoodColour[] = [
       },
       {
         title: "It’s about how much",
-        text: "A little rice and a big bowl of rice are the same food, but very different amounts of carbohydrate. That’s why it helps to count. Read the label, weigh your portion and add up the orange foods on your plate.",
+        text: "A little rice and a big bowl of rice are the same food, but very different amounts of carbohydrate. You don’t have to do the sums, though. In her Diet Planner, Sophie counts the carbs for you.",
       },
       {
         title: "How to include them",
@@ -69,7 +69,7 @@ export const colours: FoodColour[] = [
       { name: "Lentils", note: "Good in soups, salads and stews.", photo: "lentils", alt: "Green lentils with goat’s cheese and mint" },
       { name: "Yoghurt and milk", note: "Choose plain, with no added sugar.", photo: "yoghurt-jar", alt: "A glass jar of plain yoghurt beside two spoons" },
     ],
-    tip: "Weigh your usual portion of rice, pasta or cereal once this week. Then use the label to work out the carbs in it.",
+    tip: "At your next meal, look for the orange foods on your plate. Then add some vegetables, protein and a little healthy fat around them.",
   },
   {
     key: "vegetables",

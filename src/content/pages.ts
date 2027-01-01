@@ -3,7 +3,7 @@
 export const home = {
   hero: {
     title: "Eating well after 40 starts with understanding your plate.",
-    text: "Carbs are not the enemy. What matters is how much you have. Learn to count your carbs and enjoy them with vegetables, healthy fats and protein, as part of a balanced approach to feeling good and managing your weight.",
+    text: "Carbs are not the enemy. What matters is how much you have. Enjoy them with vegetables, healthy fats and protein, as part of a balanced approach to feeling good and managing your weight.",
   },
   intro: {
     title: "A fresher way to think about food.",
@@ -20,7 +20,7 @@ export const home = {
     title: "Yes, you can eat carbs after 40. It’s about how much.",
     paragraphs: [
       "Carbohydrates give you energy, and they can be an important part of a healthy, balanced diet. The question isn’t whether to eat them. It’s how much you have, which ones you choose, and what you eat alongside them.",
-      "The same food can be a small portion or a very large one, and that’s easy to miss until you count. Carbohydrates alone don’t decide your weight, though. Your overall eating pattern, activity and individual needs all play a part.",
+      "The same food can be a small portion or a very large one, and that’s easy to miss. Carbohydrates alone don’t decide your weight, though. Your overall eating pattern, activity and individual needs all play a part.",
     ],
     often: {
       title: "Enjoy often",
@@ -36,8 +36,8 @@ export const home = {
     },
   },
   counting: {
-    title: "How to count your carbs.",
-    text: "Counting carbs simply means knowing how much carbohydrate is in the food you eat. It takes a little practice, and then it becomes second nature.",
+    title: "No counting. I’ll do it for you.",
+    text: "How much carbohydrate you have matters, but you don’t need to work it out yourself. In my Diet Planner, I count the carbs for you, so you can simply enjoy your food.",
   },
   after40: {
     title: "Why eating well after 40 matters.",
@@ -69,7 +69,7 @@ export const home = {
   planner: {
     title: "Be first to get Sophie’s Diet Planner.",
     paragraphs: [
-      "Sophie’s new Diet Planner is all about counting your carbs. Not cutting them out, but knowing how much you have, so you can enjoy them in the amount that suits you.",
+      "Carbs matter, and so does how much you have. In her new Diet Planner, Sophie counts them for you, so you can enjoy your meals without cutting carbs out or doing the sums.",
       "It launches in early 2027. Join the waitlist and be among the first to hear.",
     ],
     philosophy: {
@@ -117,7 +117,7 @@ export const about = {
       title: "How I approach nutrition",
       paragraphs: [
         "I like to keep things simple. Before I think about numbers, I look at the plate. Is there something for energy? Something green, or red, or orange? Some protein? A little healthy fat to bring it together?",
-        "That’s where the four colours come from. Then comes the amount, above all for the carbs. Counting them isn’t about being strict. It shows you what’s really on your plate, so you can decide what suits you.",
+        "That’s where the four colours come from. Then comes the amount, above all for the carbs. That’s the part I take care of for you in my Diet Planner, so you can think about the food and not the numbers.",
       ],
     },
     {
@@ -139,7 +139,7 @@ export const about = {
     title: "And yes, about those carbs",
     paragraphs: [
       "If I could change one thing about how we talk about food, it would be this. A potato is not a moral failing.",
-      "It isn’t about the carbs themselves. It’s about how much you have. Bread, rice, oats and fruit can all belong in a balanced way of eating, and once you know how to count them, you can enjoy them with confidence.",
+      "It isn’t about the carbs themselves. It’s about how much you have. Bread, rice, oats and fruit can all belong in a balanced way of eating. And you don’t have to count them. I do that for you in my Diet Planner, so you can simply enjoy your meal.",
     ],
   },
   closing: {
@@ -155,7 +155,7 @@ export const disclaimer = {
     "The content on this website is for general education and inspiration. It isn’t medical advice, a diagnosis or a treatment plan, and it doesn’t replace advice from a doctor, registered dietitian or other qualified health professional who knows you.",
     "Please speak to a health professional before making significant changes to how you eat if you have a medical condition, take medication, are pregnant or breastfeeding, or have or have had an eating disorder.",
     "If you live with diabetes or take medication that affects your blood glucose, changing the amount or type of carbohydrate you eat can affect your levels and your treatment. Talk to your diabetes team first.",
-    "Our information about counting carbohydrates is for general education about food. It isn’t designed for working out doses of insulin or any other medication, and must not be used for that.",
+    "Our information about carbohydrates, including any amounts we give, is for general education about food. It isn’t designed for working out doses of insulin or any other medication, and must not be used for that.",
     "Everyone is different. We don’t promise any particular result, including weight loss. Recipes list their ingredients, but always check labels yourself if you have an allergy or intolerance.",
   ],
 };
