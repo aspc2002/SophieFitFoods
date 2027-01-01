@@ -5,10 +5,16 @@ import { useEffect, useRef } from "react";
 import { contactFormUrl, site } from "@/content/site";
 import { validateContact, type ContactInput } from "@/lib/validation";
 import { BotTrap, Field, FormMessage } from "./fields";
+import { EmailCard } from "./EmailCard";
 import { buttonClass } from "./ui";
 import { formsConnected, useForm } from "./useForm";
 
+/** The form when messages have somewhere to go, and a simple way to email when they don’t. */
 export function ContactForm() {
+  return formsConnected || contactFormUrl ? <Form /> : <EmailCard />;
+}
+
+function Form() {
   const { state, errors, message, onSubmit, clear } = useForm<ContactInput>({
     endpoint: "/api/contact",
     sheetUrl: contactFormUrl,
@@ -30,7 +36,6 @@ export function ContactForm() {
 
   return (
     <form noValidate onSubmit={onSubmit} aria-label="Contact Sophie FitFoods" className="relative grid gap-5 rounded-lg bg-white p-6 shadow-card sm:p-9">
-      {!formsConnected && !contactFormUrl && <p className="rounded-md bg-fats/25 px-4 py-3">This form isn’t switched on yet. Please email <a className="text-link break-words" href={`mailto:${site.legal.contactEmail}`}>{site.legal.contactEmail}</a> instead.</p>}
       <div className="grid gap-5 sm:grid-cols-2">
         <Field id="c-name" name="name" label="Name" autoComplete="name" maxLength={100} error={errors.name} onChange={() => clear("name")} />
         <Field id="c-email" name="email" type="email" inputMode="email" label="Email" autoComplete="email" maxLength={254} error={errors.email} onChange={() => clear("email")} />
