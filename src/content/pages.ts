@@ -61,7 +61,8 @@ export const home = {
   sophie: {
     title: "Hello, I’m Sophie.",
     paragraphs: [
-      "I was born in Avignon, in the south of France, and I now live in Spain. I have a Health Coaching diploma, specialised in nutrition.",
+      "I was born in Avignon, in the south of France, and I now live in Spain.",
+      "I started learning about food with my two boys, who both have Type 1 diabetes. That came before any diploma, and it inspired me to train as a health coach. I now have a Health Coaching diploma, specialised in nutrition.",
       "Today, I want to share my knowledge, experience and love of food to help others, particularly those over 40, make healthier choices, feel better and enjoy food along the way.",
     ],
   },
