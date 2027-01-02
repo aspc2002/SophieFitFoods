@@ -98,7 +98,7 @@ export const recipes: Recipe[] = [
     cookMinutes: 3,
     serves: 2,
     categories: ["lunch", "vegetarian", "fibre-rich"],
-    colours: ["carbs", "vegetables", "fats", "protein"],
+    colours: ["carbs", "vegetables", "fats"],
     ingredients: ["20g pine nuts", "400g tin chickpeas, drained and rinsed", "80g rocket", "¼ cucumber, chopped", "80g feta", "1 tbsp extra virgin olive oil", "Juice of ½ lemon", "½ tsp dried oregano", "Black pepper"],
     method: [
       "Toast the pine nuts in a dry pan over a medium heat for 2 to 3 minutes. Shake them often, as they burn quickly.",
@@ -106,7 +106,7 @@ export const recipes: Recipe[] = [
       "Add the chickpeas and cucumber and toss well.",
       "Fold through the rocket, crumble over the feta and finish with the pine nuts.",
     ],
-    balance: "Chickpeas are the carbohydrate, rocket and cucumber the vegetables, and pine nuts and olive oil the healthy fats. The feta brings the protein.",
+    balance: "Chickpeas are the carbohydrate, rocket and cucumber the vegetables, and feta, pine nuts and olive oil the healthy fats. Add a boiled egg or some chicken for protein.",
     tip: "Packing it for lunch? Keep the rocket separate and add it just before eating.",
   },
   {
@@ -196,7 +196,7 @@ export const recipes: Recipe[] = [
       "Add the courgettes and cook for 7 minutes more, until the lentils and vegetables are tender.",
       "Stir in the lemon juice, season with pepper, and serve with a teaspoon of pesto on each bowl.",
     ],
-    balance: "Lentils and potato are the carbohydrates in this fibre-rich bowl. Add some grated cheese or a poached egg for protein.",
+    balance: "Lentils and potato are the carbohydrates in this fibre-rich bowl. Add a poached egg for protein.",
     tip: "Use a 400g tin of lentils if you’re short of time. Add it with the courgettes and halve the stock.",
   },
   {
@@ -241,7 +241,7 @@ export const recipes: Recipe[] = [
       "Mix the quinoa with the vinegar and herbs, then fold in the roasted vegetables and any juices.",
       "Season, and scatter over the Brazil nuts.",
     ],
-    balance: "A generous helping of vegetables with a wholegrain base. Add an egg, some chicken or a little feta for protein.",
+    balance: "A generous helping of vegetables with a wholegrain base. Add an egg, some chicken or a spoonful of cottage cheese for protein.",
   },
   {
     slug: "baked-salmon-broccoli-brown-rice",

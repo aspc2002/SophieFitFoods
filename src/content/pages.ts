@@ -44,7 +44,7 @@ export const home = {
     text: "Our bodies change as we get older, and what we eat can support us through it. There are no miracle foods here, only good habits that add up.",
     topics: [
       { title: "Maintaining muscle", text: "We slowly lose muscle with age. Staying active and eating well both help you hold on to your strength." },
-      { title: "Getting enough protein", text: "Include a source of protein at each meal, such as eggs, fish, chicken, cheese or tofu. Yoghurt and beans count as carbohydrates." },
+      { title: "Getting enough protein", text: "Include a source of protein at each meal, such as eggs, fish, chicken, cottage cheese or tofu. Yoghurt and beans count as carbohydrates, and other cheeses as fats." },
       { title: "Fibre and digestion", text: "Wholegrains, vegetables, fruit, beans and lentils help to keep your digestion comfortable and regular." },
       { title: "Steady energy", text: "Regular, balanced meals can help you avoid running on empty and reaching for whatever is closest." },
       { title: "Bone health", text: "Calcium, vitamin D and protein all matter for bones, and so does weight-bearing movement like walking." },

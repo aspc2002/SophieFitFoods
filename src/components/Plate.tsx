@@ -237,11 +237,26 @@ function Yoghurt() {
 function Cheese() {
   return (
     <>
-      <path d="M-40 4L30-26C40-16 42-4 42 6V26L-40 30Z" fill="#1b1f1c" opacity=".2" transform="translate(5 8)" />
-      <path d="M-40 4L30-26C39-18 42-6 42 4Z" fill="#ffe9a6" />
-      <path d="M-40 4H42V26L-40 30Z" fill="#f5c84c" />
-      <circle cx="-14" cy="16" r="6" fill="#d9a62c" /><circle cx="12" cy="13" r="4.5" fill="#d9a62c" /><circle cx="28" cy="19" r="5" fill="#d9a62c" />
-      <ellipse cx="18" cy="-9" rx="6" ry="3" fill="#ecc968" />
+      <path d="M-40 4L30-26C40-16 42-4 42 6V26L-40 30Z" fill="#1b1f1c" opacity=".24" transform="translate(5 8)" />
+      <path d="M-40 4L30-26C39-18 42-6 42 4Z" fill="#fffbea" />
+      <path d="M-40 4H42V26L-40 30Z" fill="#fdeeb9" />
+      <circle cx="-14" cy="16" r="6" fill="#d9a441" /><circle cx="12" cy="13" r="4.5" fill="#d9a441" /><circle cx="28" cy="19" r="5" fill="#d9a441" />
+      <ellipse cx="18" cy="-9" rx="6" ry="3" fill="#ecd48e" />
+    </>
+  );
+}
+
+function CottageCheese() {
+  const curds = [[-16, -12, 8], [0, -18, 9], [15, -11, 8], [-21, 3, 8], [-6, -2, 10], [11, 3, 9], [22, 5, 7], [-13, 15, 9], [4, 17, 9], [18, 16, 7]];
+  return (
+    <>
+      <circle cx="5" cy="8" r="40" fill="#1b1f1c" opacity=".2" />
+      <circle r="40" fill="#f4b860" />
+      <circle r="34" fill="#e3ddcf" />
+      {curds.map(([x, y, r]) => (
+        <g key={`${x}${y}`}><circle cx={x + 1.5} cy={y + 2} r={r} fill="#cfc7b4" /><circle cx={x} cy={y} r={r} fill="#fffdf8" /></g>
+      ))}
+      <path d="M-4 3C-10-6-2-13 5-11C7-4 3 2-4 3Z" fill="#4f9b57" />
     </>
   );
 }
@@ -294,9 +309,9 @@ const food: Record<ColourKey, ReactNode> = {
       <At x={256} y={350} s={0.78}><OilDish /></At>
       <At x={114} y={340} r={-18} s={0.86}><Olive /></At>
       <At x={122} y={378} r={26} s={0.86}><Olive /></At>
-      <At x={246} y={434} r={24} s={0.92}><Almond /></At>
-      <At x={266} y={478} r={-46} s={0.92}><Almond /></At>
-      <At x={230} y={478} r={74} s={0.92}><Almond /></At>
+      <At x={242} y={424} r={-22} s={0.86}><Almond /></At>
+      <At x={272} y={424} r={28} s={0.86}><Almond /></At>
+      <At x={247} y={478} s={0.84}><Cheese /></At>
       <At x={186} y={402} r={18} s={0.98}><Avocado /></At>
     </>
   ),
@@ -304,7 +319,7 @@ const food: Record<ColourKey, ReactNode> = {
     <>
       <At x={444} y={348} s={0.9} r={-6}><Salmon /></At>
       <At x={348} y={358} r={-14} s={0.86}><Egg /></At>
-      <At x={352} y={450} s={0.94}><Cheese /></At>
+      <At x={352} y={450} s={0.84}><CottageCheese /></At>
       <At x={420} y={424} s={0.94}><Tofu /></At>
     </>
   ),

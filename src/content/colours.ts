@@ -1,7 +1,8 @@
 /**
  * HOUSE RULE: which foods belong to which colour
  *   Carbohydrates: yoghurt, milk, lentils, chickpeas and every kind of bean
- *   Protein: cheese, fish, eggs, meat and tofu
+ *   Healthy fats: every cheese except cottage cheese, plus olive oil, avocado, nuts, seeds and olives
+ *   Protein: cottage cheese, fish, eggs, meat and tofu
  * Keep to this in all copy and in the `colours` of every recipe.
  */
 export type ColourKey = "carbs" | "vegetables" | "fats" | "protein";
@@ -111,7 +112,7 @@ export const colours: FoodColour[] = [
     name: "Healthy fats",
     short: "Fats",
     summary: "Flavour, satisfaction and help absorbing certain vitamins. A little goes a long way.",
-    examples: ["Olive oil", "Avocado", "Almonds", "Walnuts", "Seeds", "Olives"],
+    examples: ["Olive oil", "Avocado", "Almonds", "Walnuts", "Seeds", "Olives", "Cheese"],
     lead: "Fat has had its share of bad press as well. Your body needs some of it, and the type you choose makes a difference.",
     sections: [
       {
@@ -131,15 +132,19 @@ export const colours: FoodColour[] = [
         text: "These bring unsaturated fat along with fibre. Nuts and seeds also add some protein and plenty of crunch. Choose unsalted ones most of the time.",
       },
       {
+        title: "Cheese",
+        text: "Cheese belongs here because much of its energy comes from fat. It also brings calcium and some protein. Quite a lot of that fat is saturated, so a small piece or a light crumble is plenty. Cottage cheese is the exception. It is usually much lower in fat, so you’ll find it with the proteins.",
+      },
+      {
         title: "Portion awareness",
         text: "All fats are high in energy, including the healthy ones. There is no need to count every almond, but it helps to drizzle rather than pour, and to enjoy a small handful rather than the bag.",
       },
     ],
     foods: [
       { name: "Nuts", note: "A small handful of almonds or walnuts.", photo: "almonds", alt: "A jar of whole almonds beside a bowl of almond and mint pesto" },
-      { name: "Olives", note: "Full of flavour. Watch the salt.", photo: "olives", alt: "Green olives marinated in oil" },
+      { name: "Olives and olive oil", note: "Full of flavour. A little goes a long way.", photo: "olives", alt: "Green olives marinated in oil" },
       { name: "Avocado", note: "Sliced, smashed or in a salad.", photo: "avocado-peas", alt: "Avocado and pea salad topped with pistachios" },
-      { name: "Extra virgin olive oil", note: "A drizzle to finish a dish.", photo: "hummus", alt: "Hummus finished with a drizzle of golden olive oil" },
+      { name: "Cheese", note: "Feta, goat’s cheese or a little hard cheese.", photo: "chickpea-feta-bowl", alt: "Crumbled feta over a salad of chickpeas, rocket and pine nuts" },
     ],
     tip: "Finish a plate of vegetables with a teaspoon of good olive oil and a squeeze of lemon.",
   },
@@ -149,7 +154,7 @@ export const colours: FoodColour[] = [
     name: "Protein",
     short: "Protein",
     summary: "The building blocks for muscle, and especially worth thinking about as we get older.",
-    examples: ["Fish", "Eggs", "Chicken", "Meat", "Cheese", "Tofu"],
+    examples: ["Fish", "Eggs", "Chicken", "Meat", "Cottage cheese", "Tofu"],
     lead: "Protein supports the muscles that carry you through life. It doesn’t have to mean steak, shakes or complicated sums.",
     sections: [
       {
@@ -166,14 +171,14 @@ export const colours: FoodColour[] = [
       },
       {
         title: "Plenty of sources to choose from",
-        text: "Fish, eggs, chicken, meat, cheese and tofu are all good sources. Oily fish such as salmon and sardines also provide omega-3 fats.",
+        text: "Fish, eggs, chicken, meat, cottage cheese and tofu are all good sources. Oily fish such as salmon and sardines also provide omega-3 fats.",
       },
     ],
     foods: [
       { name: "Fish", note: "Include an oily one, such as salmon.", photo: "salmon-avocado", alt: "Pieces of cooked salmon with lettuce and avocado" },
       { name: "Eggs", note: "Quick, affordable and versatile.", photo: "eggs", alt: "A box of fresh eggs" },
       { name: "Chicken", note: "Grilled, roasted or in a tray bake.", photo: "spiced-chicken-bowl", alt: "Spiced grilled chicken strips on green salad leaves" },
-      { name: "Cheese", note: "Cottage cheese, feta or a little hard cheese.", photo: "cottage-cheese-blackberries", alt: "A bowl of cottage cheese with blackberries and cashew nuts" },
+      { name: "Cottage cheese", note: "Mild, creamy and ready to eat.", photo: "cottage-cheese-blackberries", alt: "A bowl of cottage cheese with blackberries and cashew nuts" },
     ],
     tip: "Look at your breakfast first. It is often the meal with the least protein, and eggs or cottage cheese are easy to add.",
   },
