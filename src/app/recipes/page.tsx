@@ -5,7 +5,7 @@ import { absolute, pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta({
   title: "Healthy recipes for balanced eating after 40 | Sophie FitFoods",
-  description: "Simple, healthy recipes with wholegrains, vegetables, healthy fats and protein. Search by ingredient or browse high-fibre, high-protein and vegetarian ideas.",
+  description: "Simple, healthy recipes with wholegrains, vegetables, fats and protein. Search by ingredient or browse high-fibre, high-protein and vegetarian ideas.",
   path: "/recipes",
 });
 

@@ -60,7 +60,7 @@ export const recipes: Recipe[] = [
       "Divide the yoghurt between two glasses or bowls.",
       "Top with the oats, then the blueberries. Eat straight away while the oats are crunchy.",
     ],
-    balance: "Yoghurt, oats and berries are all orange foods here, and the almonds add a little healthy fat. Add a boiled egg on the side for protein.",
+    balance: "Yoghurt, oats and berries are all orange foods here, and the almonds add a little fat. Add a boiled egg on the side for protein.",
     tip: "Make a bigger batch of the oats and keep them in an airtight jar for up to a week.",
   },
   {
@@ -106,7 +106,7 @@ export const recipes: Recipe[] = [
       "Add the chickpeas and cucumber and toss well.",
       "Fold through the rocket, crumble over the feta and finish with the pine nuts.",
     ],
-    balance: "Chickpeas are the carbohydrate, rocket and cucumber the vegetables, and feta, pine nuts and olive oil the healthy fats. Add a boiled egg or some chicken for protein.",
+    balance: "Chickpeas are the carbohydrate, rocket and cucumber the vegetables, and feta, pine nuts and olive oil the fats. Add a boiled egg or some chicken for protein.",
     tip: "Packing it for lunch? Keep the rocket separate and add it just before eating.",
   },
   {
@@ -219,7 +219,7 @@ export const recipes: Recipe[] = [
       "Cover and chill overnight, or for at least 6 hours.",
       "Loosen with a splash of milk, divide between two glasses and top with the pecans.",
     ],
-    balance: "Oats, fruit, milk and yoghurt are the carbohydrates, with healthy fats from the pecans and chia seeds.",
+    balance: "Oats, fruit, milk and yoghurt are the carbohydrates, with fats from the pecans and chia seeds.",
     tip: "It keeps in the fridge for up to two days.",
   },
   {
@@ -304,7 +304,7 @@ export const recipes: Recipe[] = [
       "Add the blackberries and cashews.",
       "Finish with a little cinnamon if you like it.",
     ],
-    balance: "Protein from the cottage cheese, fibre from the berries and healthy fat from the nuts.",
+    balance: "Protein from the cottage cheese, fibre from the berries and fat from the nuts.",
     tip: "Want something more filling? Add a slice of wholegrain toast.",
   },
   {
@@ -347,7 +347,7 @@ export const recipes: Recipe[] = [
       "With the motor running, add the cold water a spoonful at a time until smooth and light.",
       "Spoon into a bowl, drizzle with the olive oil and grind over some black pepper. Serve with the vegetable sticks.",
     ],
-    balance: "Chickpeas are the carbohydrate, tahini and olive oil the healthy fats, and there are vegetables for scooping.",
+    balance: "Chickpeas are the carbohydrate, tahini and olive oil the fats, and there are vegetables for scooping.",
     tip: "It keeps in the fridge for up to three days.",
   },
   {
@@ -369,7 +369,7 @@ export const recipes: Recipe[] = [
       "Gently fold in the spinach and avocado.",
       "Scatter over the almonds and serve.",
     ],
-    balance: "Beans are the carbohydrate, and the avocado, almonds and olive oil supply the healthy fats. Add some tuna or an egg for protein.",
+    balance: "Beans are the carbohydrate, and the avocado, almonds and olive oil supply the fats. Add some tuna or an egg for protein.",
   },
   {
     slug: "broccoli-chilli-brown-rice",

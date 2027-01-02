@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/metadata";
 
 export const metadata = pageMeta({
   title: "The four-colour plate: carbs, vegetables, fats and protein | Sophie FitFoods",
-  description: "A simple visual guide to a balanced diet for over 40s. See how carbohydrates, vegetables, healthy fats and protein work together on your plate.",
+  description: "A simple visual guide to a balanced diet for over 40s. See how carbohydrates, vegetables, fats and protein work together on your plate.",
   path: "/four-colours",
 });
 

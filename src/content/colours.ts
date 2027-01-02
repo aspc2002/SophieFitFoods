@@ -1,7 +1,7 @@
 /**
  * HOUSE RULE: which foods belong to which colour
  *   Carbohydrates: yoghurt, milk, lentils, chickpeas and every kind of bean
- *   Healthy fats: every cheese except cottage cheese, plus olive oil, avocado, nuts, seeds and olives
+ *   Fats: every cheese except cottage cheese, plus olive oil, avocado, nuts, seeds and olives
  *   Protein: cottage cheese, fish, eggs, meat and tofu
  * Keep to this in all copy and in the `colours` of every recipe.
  */
@@ -53,7 +53,7 @@ export const colours: FoodColour[] = [
       },
       {
         title: "How to include them",
-        text: "Start with the carbohydrate you enjoy, then build around it. Add plenty of vegetables, some protein and a little healthy fat. Eaten together, they make a meal that is more varied and usually keeps you satisfied for longer.",
+        text: "Start with the carbohydrate you enjoy, then build around it. Add plenty of vegetables, some protein and a little fat. Eaten together, they make a meal that is more varied and usually keeps you satisfied for longer.",
       },
       {
         title: "Do you have to cut them out to manage your weight?",
@@ -70,7 +70,7 @@ export const colours: FoodColour[] = [
       { name: "Lentils", note: "Good in soups, salads and stews.", photo: "lentils", alt: "Green lentils with goat’s cheese and mint" },
       { name: "Yoghurt and milk", note: "Choose plain, with no added sugar.", photo: "yoghurt-jar", alt: "A glass jar of plain yoghurt beside two spoons" },
     ],
-    tip: "At your next meal, look for the orange foods on your plate. Then add some vegetables, protein and a little healthy fat around them.",
+    tip: "At your next meal, look for the orange foods on your plate. Then add some vegetables, protein and a little fat around them.",
   },
   {
     key: "vegetables",
@@ -109,7 +109,7 @@ export const colours: FoodColour[] = [
   {
     key: "fats",
     colour: "Yellow",
-    name: "Healthy fats",
+    name: "Fats",
     short: "Fats",
     summary: "Flavour, satisfaction and help absorbing certain vitamins. A little goes a long way.",
     examples: ["Olive oil", "Avocado", "Almonds", "Walnuts", "Seeds", "Olives", "Cheese"],
@@ -137,7 +137,7 @@ export const colours: FoodColour[] = [
       },
       {
         title: "Portion awareness",
-        text: "All fats are high in energy, including the healthy ones. There is no need to count every almond, but it helps to drizzle rather than pour, and to enjoy a small handful rather than the bag.",
+        text: "All fats are high in energy, whichever kind you choose. There is no need to count every almond, but it helps to drizzle rather than pour, and to enjoy a small handful rather than the bag.",
       },
     ],
     foods: [

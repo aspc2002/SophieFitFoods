@@ -328,7 +328,7 @@ const food: Record<ColourKey, ReactNode> = {
 const rimLabels: Record<ColourKey, { path: string; ink: string; text: string }> = {
   carbs: { path: "M49 300A251 251 0 0 1 300 49", ink: "var(--color-carbs-ink)", text: "Carbohydrates" },
   vegetables: { path: "M300 49A251 251 0 0 1 551 300", ink: "var(--color-vegetables-ink)", text: "Vegetables" },
-  fats: { path: "M37 300A263 263 0 0 0 300 563", ink: "var(--color-fats-ink)", text: "Healthy fats" },
+  fats: { path: "M37 300A263 263 0 0 0 300 563", ink: "var(--color-fats-ink)", text: "Fats" },
   protein: { path: "M300 563A263 263 0 0 0 563 300", ink: "var(--color-protein-ink)", text: "Protein" },
 };
 
@@ -347,7 +347,7 @@ interface PlateProps {
 
 export function Plate({ className, active = null, wrap, decorative, id = "plate" }: PlateProps) {
   const label =
-    "The Sophie FitFoods four-colour plate: orange for carbohydrates, green for vegetables, yellow for healthy fats and blue for protein.";
+    "The Sophie FitFoods four-colour plate: orange for carbohydrates, green for vegetables, yellow for fats and blue for protein.";
   return (
     <svg
       viewBox="0 0 600 600"

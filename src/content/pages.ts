@@ -3,7 +3,7 @@
 export const home = {
   hero: {
     title: "Eating well after 40 starts with understanding your plate.",
-    text: "Carbs are not the enemy. What matters is how much you have. Enjoy them with vegetables, healthy fats and protein, as part of a balanced approach to feeling good and managing your weight.",
+    text: "Carbs are not the enemy. What matters is how much you have. Enjoy them with vegetables, fats and protein, as part of a balanced approach to feeling good and managing your weight.",
   },
   intro: {
     title: "A fresher way to think about food.",
@@ -116,7 +116,7 @@ export const about = {
     {
       title: "How I approach nutrition",
       paragraphs: [
-        "I like to keep things simple. Before I think about numbers, I look at the plate. Is there something for energy? Something green, or red, or orange? Some protein? A little healthy fat to bring it together?",
+        "I like to keep things simple. Before I think about numbers, I look at the plate. Is there something for energy? Something green, or red, or orange? Some protein? A little fat to bring it together?",
         "That’s where the four colours come from. Then comes the amount, above all for the carbs. That’s the part I take care of for you in my Diet Planner, so you can think about the food and not the numbers.",
       ],
     },
